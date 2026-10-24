@@ -28,6 +28,12 @@ START = dt.date(2023, 9, 26)
 CLASSES = ["rfk_left", "rfk_right", "thing_only", "rfk_only"]
 
 
+def utc(s):
+    """A posted_at string as a UTC datetime; one with no zone is read as UTC."""
+    t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    return t.replace(tzinfo=dt.timezone.utc) if t.tzinfo is None else t.astimezone(dt.timezone.utc)
+
+
 def load():
     con = sqlite3.connect(ROOT / "data" / "catalog.sqlite")
     q = """SELECT i.id, i.source, i.query, i.post_url, i.author, i.posted_at, i.text, i.headline, i.domain,
@@ -442,7 +448,7 @@ def main():
         for r in by[k]:
             p = r["posted_at"]
             try:
-                t = dt.datetime.fromisoformat(p.replace("Z", "+00:00"))
+                t = utc(p)
             except ValueError:
                 continue
             ts.append((t - dt.datetime(START.year, START.month, START.day, tzinfo=dt.timezone.utc)).total_seconds() / 86400)
@@ -450,7 +456,7 @@ def main():
     hrs = []
     for r in by["rfk_left"]:
         try:
-            t = dt.datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00"))
+            t = utc(r["posted_at"])
             hrs.append(t.hour + t.minute / 60)
         except ValueError:
             pass
