@@ -18,7 +18,7 @@ tools/classify_loop.sh                    # fetch + score new images until the c
 ./publish.sh                              # numbers → pages → card → storage → docs/
 ```
 
-`data/catalog.sqlite` holds every row: `items` (sightings), `images` (files, perceptual
+`data/catalog.sqlite` has every row: `items` (sightings), `images` (files, perceptual
 hashes), `vision` (scores, class), `runs` (which days each collector finished). Pictures
 outside the four walls are scored and then deleted.
 
@@ -41,7 +41,7 @@ outside the four walls are scored and then deleted.
 - `tools/upload.py` — new pictures and the build's rows to the R2 bucket `split-screen`. The three newest builds' rows stay.
 - `media/worker.js` — gives out that bucket at https://split-screen-media.nanobotco.workers.dev
   (`cd media && npx wrangler deploy`).
-- `tools/thumbs_from.py` — small pictures from a folder of saved ones kept elsewhere.
+- `tools/thumbs_from.py` — small pictures from a folder of full ones, for those not on the server.
 - `tools/sheet.py` — contact sheets for checking thresholds by eye.
 
 Code MIT. Words and numbers CC BY 4.0. Pictures belong to their owners.
