@@ -15,7 +15,7 @@ Pictures posted beside RFK Jr. since 2023-09-26, sorted by what sits next to his
 tools/bsky_fleet.sh                       # Bluesky, 12 workers, resumable
 .venv/bin/python collect/gdelt.py         # GDELT news images, slow (shared IP is throttled)
 tools/classify_loop.sh                    # fetch + score new images until the collectors stop
-./publish.sh                              # numbers → pages → card → docs/
+./publish.sh                              # numbers → pages → card → storage → docs/
 ```
 
 `data/catalog.sqlite` holds every row: `items` (sightings), `images` (files, perceptual
@@ -37,6 +37,11 @@ outside the four walls are scored and then deleted.
   fits, Shannon entropy, Jensen–Shannon divergence, Mann–Whitney, Kruskal–Wallis,
   Spearman, Rayleigh test on hour of day, news–social cross-correlation.
 - `tools/site.py`, `tools/card.py` — the site and its share card.
+- `tools/media.py` — each wall's rows, its index and its headline words, laid out so a page reads the pieces it shows.
+- `tools/upload.py` — new pictures and the build's rows to the R2 bucket `split-screen`. The three newest builds' rows stay.
+- `media/worker.js` — gives out that bucket at https://split-screen-media.nanobotco.workers.dev
+  (`cd media && npx wrangler deploy`).
+- `tools/thumbs_from.py` — small pictures from a folder of saved ones kept elsewhere.
 - `tools/sheet.py` — contact sheets for checking thresholds by eye.
 
 Code MIT. Words and numbers CC BY 4.0. Pictures belong to their owners.

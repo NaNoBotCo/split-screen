@@ -19,7 +19,15 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "site"
 SITE_URL = os.environ.get("SITE_URL", "https://nanobotco.github.io/split-screen").rstrip("/")
 sys.path.insert(0, str(ROOT / "vision"))
+sys.path.insert(0, str(ROOT / "tools"))
 import doom  # noqa: E402
+import media  # noqa: E402
+
+# the pictures and the walls' rows are in Cloudflare storage (media/worker.js); publish.sh uploads them first
+MEDIA_URL = os.environ.get("MEDIA_URL", "https://split-screen-media.nanobotco.workers.dev").rstrip("/")
+THUMBS = ROOT / "data" / "thumbs"          # every 320-pixel picture made so far; stays between builds
+MEDIA = ROOT / "build" / "media" / "data"  # this build's rows
+BUILD = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S")
 
 START = "2023-09-26"
 WALLS = [
@@ -165,18 +173,20 @@ def load():
 
 
 def thumbs(rows):
-    d = OUT / "img"
-    d.mkdir(parents=True, exist_ok=True)
+    """Makes the pictures that are new, returns the sha1 of every one there is."""
+    THUMBS.mkdir(parents=True, exist_ok=True)
+    have = {f[:-4] for f in os.listdir(THUMBS) if f.endswith(".jpg")}
     for sha, path in {r[8]: r[13] for r in rows}.items():
-        t = d / f"{sha}.jpg"
-        if t.exists() or not path:
-            continue
-        src = ROOT / path
-        if not src.exists():
+        src = ROOT / path if path else None
+        if sha in have or not src or not src.exists():
             continue
         im = Image.open(src).convert("RGB")
         im.thumbnail((320, 320))
-        im.save(t, "JPEG", quality=74, optimize=True)
+        part = THUMBS / f"{sha}.part"
+        im.save(part, "JPEG", quality=74, optimize=True)
+        part.rename(THUMBS / f"{sha}.jpg")
+        have.add(sha)
+    return have
 
 
 def main():
@@ -185,7 +195,9 @@ def main():
     (OUT / "data").mkdir(parents=True)
     rows = load()
     math = json.loads((ROOT / "data" / "math.json").read_text()) if (ROOT / "data" / "math.json").exists() else {}
-    thumbs(rows)
+    have = thumbs(rows)
+    if MEDIA.exists():
+        shutil.rmtree(MEDIA)
     famsize = {}
     fam_of = {}
     # families as math.py drew them: reuse its sha1 -> size where present
@@ -201,8 +213,8 @@ def main():
                              "r": round(rfk or 0, 3), "doom": dscore, "e": eng, "p": ph})
     for w in WALLS:
         items = sorted(walls[w[1]], key=lambda x: x["d"], reverse=True)
-        # sightings of one picture fold into its phash family in the browser; ship the phash
-        (OUT / "data" / f"{w[0]}.json").write_text(json.dumps(items, separators=(",", ":")))
+        walls[w[1]] = items
+        print(w[0], json.dumps(media.write(MEDIA / BUILD, w[0], items, have, START)))
     counts = {w[1]: len(walls[w[1]]) for w in WALLS}
     pics = {w[1]: len({x["s"] for x in walls[w[1]]}) for w in WALLS}
 
@@ -211,10 +223,10 @@ def main():
         ims = []
         seen = set()
         for x in sorted(walls[klass], key=lambda x: (-x["doom"], x["d"])):
-            if x["s"] in seen:
+            if x["s"] in seen or x["s"] not in have:
                 continue
             seen.add(x["s"])
-            ims.append(f'<img src="img/{x["s"]}.jpg" alt="" loading="lazy">')
+            ims.append(f'<img src="{MEDIA_URL}/img/{x["s"]}.jpg" alt="" loading="lazy">')
             if len(ims) == 3:
                 break
         return "".join(ims)
@@ -261,12 +273,12 @@ one composite and its recrops, matched by <dfn title="a 64-bit fingerprint of ho
 <label>Year <select id="year"><option value="">All</option>{yopts}</select></label>
 <label><input type="checkbox" id="fold" checked> One per picture</label>
 <label><input type="search" id="q" placeholder="headline words" aria-label="Search headlines"></label>
-<span class="count" id="count"></span></div>
+<span class="count" id="count" role="status">…</span></div>
 <div class="chips" id="chips">{chips}</div>
-<div class="wall" id="wall" aria-live="polite"></div>
+<div class="wall" id="wall"></div>
 <button class="more" id="more" hidden>More</button>
 <dialog id="dlg"><button class="x" aria-label="Close">×</button><img alt=""><div class="body"></div></dialog>
-<script>{WALL_JS.replace("__SLUG__", slug)}</script>"""
+<script>{WALL_JS.replace("__SLUG__", slug).replace("__MEDIA__", MEDIA_URL).replace("__BUILD__", BUILD)}</script>"""
         page(f"{slug}/index.html", f"{en} — Split Screen", line, body, f"{slug}/")
 
     math_page(math, counts)
@@ -279,45 +291,78 @@ one composite and its recrops, matched by <dfn title="a 64-bit fingerprint of ho
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{SITE_URL}/{u}</loc></url>" for u in urls) + "</urlset>")
     shutil.copy(ROOT / "data" / "math.json", OUT / "data" / "math.json") if (ROOT / "data" / "math.json").exists() else None
-    print(f"site: {sum(counts.values())} sightings, {len(list((OUT / 'img').glob('*.jpg')))} thumbs")
+    print(f"site: {sum(counts.values())} sightings, {len(have)} pictures, rows {BUILD}")
 
 
 WALL_JS = r"""
 (async()=>{
-const all=await (await fetch('../data/__SLUG__.json')).json();
-const $=s=>document.querySelector(s);const wall=$('#wall'),more=$('#more'),dlg=$('#dlg');
-const on=new Set();let shown=0,list=[];
-function hd(a,b){let x=BigInt('0x'+a)^BigInt('0x'+b),n=0;while(x){n+=Number(x&1n);x>>=1n}return n}
-// fold sightings into families: same file, or within 8 bits of perceptual hash
-const fams=[];const famOf=new Map();
-for(const it of all){let f=famOf.get(it.s);
- if(f===undefined){for(let i=0;i<fams.length&&f===undefined;i++){if(hd(fams[i].p,it.p)<=8)f=i}
-  if(f===undefined){f=fams.length;fams.push({p:it.p,n:0})}famOf.set(it.s,f)}
- it.f=f;fams[f].n++}
-for(const it of all)it.fn=fams[it.f].n;
-function apply(){const y=$('#year').value,q=$('#q').value.toLowerCase(),s=$('#sort').value,fold=$('#fold').checked;
- list=all.filter(it=>(!y||it.d.startsWith(y))&&(!on.size||on.has(it.t))&&(!q||it.h.toLowerCase().includes(q)));
- const k={d:(a,b)=>b.d.localeCompare(a.d),o:(a,b)=>a.d.localeCompare(b.d),doom:(a,b)=>b.doom-a.doom,fam:(a,b)=>b.fn-a.fn||b.d.localeCompare(a.d),e:(a,b)=>(b.e||0)-(a.e||0)}[s];
- list.sort(k);
- if(fold){const seen=new Set();list=list.filter(it=>{if(seen.has(it.f))return false;seen.add(it.f);return true})}
- $('#count').textContent=list.length.toLocaleString()+(fold?' pictures':' sightings');
- wall.innerHTML='';shown=0;page()}
+const M='__MEDIA__',D=M+'/data/__BUILD__/__SLUG__',PAGE=60,DAY=864e5;
+const $=s=>document.querySelector(s);const wall=$('#wall'),more=$('#more'),dlg=$('#dlg'),count=$('#count');
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=async(u,a,b)=>{const r=await fetch(b===undefined?u:`${u}?r=${a}-${b-1}`);if(!r.ok)throw new Error(r.status);return r};
+let H,off,fam,eng,day,doom,thing,pic,fn;
+try{
+ // the index: a header, then one column after another (tools/media.py)
+ const buf=await (await get(D+'.idx')).arrayBuffer(),hl=new DataView(buf).getUint32(0,true);
+ H=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,4,hl)));let p=4+hl;const n=H.n;
+ const col=(T,k)=>{const c=new T(buf,p,k);p+=k*T.BYTES_PER_ELEMENT;return c};
+ off=col(Uint32Array,H.offs);fam=col(Uint32Array,n);eng=col(Uint32Array,n);day=col(Uint16Array,n);doom=col(Uint16Array,n);thing=col(Uint8Array,n);pic=col(Uint8Array,n);
+ fn=new Uint32Array(H.families);for(const f of fam)fn[f]++;
+}catch(e){count.textContent='The pictures did not load. Reload to try again.';return}
+const t0=Date.parse(H.start),date=i=>new Date(t0+day[i]*DAY).toISOString().slice(0,10);
+// rows: whole chunks by byte position, neighbours in one request, each chunk fetched once
+const chunks=new Map();
+async function rows(ids){
+ const need=[...new Set(ids.map(i=>Math.floor(i/H.chunk)))].filter(c=>!chunks.has(c)).sort((a,b)=>a-b);
+ for(let k=0;k<need.length;){let e=k;while(e+1<need.length&&need[e+1]-need[e]<=2)e++;
+  const a=need[k],b=need[e];
+  const got=get(D+'.json',off[a],off[b+1]).then(r=>r.arrayBuffer()).then(x=>{const u=new Uint8Array(x),t=new TextDecoder(),m=new Map();
+   for(let c=a;c<=b;c++)m.set(c,JSON.parse('['+t.decode(u.subarray(off[c]-off[a],off[c+1]-off[a])).replace(/[,\]\s]+$/,'')+']'));return m});
+  for(let c=a;c<=b;c++){const q=got.then(m=>m.get(c));q.catch(()=>chunks.delete(c));chunks.set(c,q)}
+  k=e+1}
+ return Promise.all(ids.map(async i=>{const it=(await chunks.get(Math.floor(i/H.chunk)))[i%H.chunk];it.i=i;it.fn=fn[fam[i]];return it}))}
+// headline words: every word typed has to start a word in the headline
+let dir;const found=new Map();
+async function search(q){
+ const ws=[...new Set(q.normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}_]{2,}/gu)||[])];if(!ws.length)return null;
+ dir=dir||await (await get(D+'.dir')).json();let hit=null;
+ for(const w of ws){
+  if(!found.has(w)){const p=[...w].slice(0,3).join(''),set=new Set();let a=-1,b=-1;
+   for(let k=0;k<dir.length-1;k++)if(dir[k][0].startsWith(p)){if(a<0)a=dir[k][1];b=dir[k+1][1]}
+   if(a>=0&&b>a)for(const line of (await (await get(D+'.words',a,b)).text()).split('\n')){const c=line.indexOf('\t');
+    if(c>0&&line.startsWith(w)){let r=0;for(const d of line.slice(c+1).split(','))set.add(r+=parseInt(d,36))}}
+   found.set(w,set)}
+  const s=found.get(w);hit=hit?new Set([...hit].filter(i=>s.has(i))):s}
+ return hit}
+const on=new Set();let shown=0,list=[],turn=0;
+async function apply(){const me=++turn,y=$('#year').value,s=$('#sort').value,fold=$('#fold').checked;let hit=null;
+ try{hit=await search($('#q').value)}catch(e){if(me===turn)count.textContent='Search did not load. Try again.';return}
+ if(me!==turn)return;
+ const lo=y?(Date.parse(y+'-01-01')-t0)/DAY:-1,hi=y?(Date.parse(+y+1+'-01-01')-t0)/DAY:1e9;
+ const T=new Uint8Array(H.things.length);H.things.forEach((t,k)=>T[k]=!on.size||on.has(t)?1:0);
+ list=[];for(let i=0;i<H.n;i++)if(pic[i]&&day[i]>=lo&&day[i]<hi&&T[thing[i]]&&(!hit||hit.has(i)))list.push(i);
+ const k={o:(a,b)=>day[a]-day[b],doom:(a,b)=>doom[b]-doom[a],fam:(a,b)=>fn[fam[b]]-fn[fam[a]]||day[b]-day[a],e:(a,b)=>eng[b]-eng[a]}[s];
+ if(k)list.sort(k);
+ if(fold){const seen=new Uint8Array(H.families);list=list.filter(i=>seen[fam[i]]?false:(seen[fam[i]]=1))}
+ count.textContent=list.length.toLocaleString()+(fold?' pictures':' sightings');
+ wall.replaceChildren();shown=0;page()}
 function tile(it){const b=document.createElement('button');b.className='tile';
  const pct=Math.min(100,it.doom/3*100);
- b.innerHTML=`<img loading="lazy" src="../img/${it.s}.jpg" alt=""><div class="cap"><div class="meta"><span>${it.d}</span><span>${it.fn>1?`<span class="fam" title="sightings of this picture">×${it.fn}</span> `:''}${esc(it.a||'')}</span></div><div class="h">${esc(it.h)}</div><div class="doom" title="doom ${it.doom}"><i style="width:${pct}%"></i></div></div>`;
+ b.innerHTML=`<img loading="lazy" src="${M}/img/${it.s}.jpg" alt=""><div class="cap"><div class="meta"><span>${it.d}</span><span>${it.fn>1?`<span class="fam" title="sightings of this picture">×${it.fn}</span> `:''}${esc(it.a||'')}</span></div><div class="h">${esc(it.h)}</div><div class="doom" title="doom ${it.doom}"><i style="width:${pct}%"></i></div></div>`;
  b.onclick=()=>open(it);return b}
-function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function page(){const f=document.createDocumentFragment();for(const it of list.slice(shown,shown+120))f.appendChild(tile(it));
- wall.appendChild(f);shown+=120;more.hidden=shown>=list.length}
-function open(it){dlg.querySelector('img').src=`../img/${it.s}.jpg`;
- const sib=all.filter(x=>x.f===it.f).sort((a,b)=>a.d.localeCompare(b.d));
- dlg.querySelector('.body').innerHTML=`<p><b>${it.d}</b> · ${esc(it.a)} · <a href="${esc(it.u)}" rel="noopener nofollow" target="_blank">source</a></p><p>${esc(it.h)}</p>
- <p class="small mute">thing: ${esc(it.t)} (${it.ts}) · face match ${it.r} · doom ${it.doom}${it.e?` · likes+reposts ${it.e}`:''}</p>
- ${sib.length>1?`<p class="small">${sib.length} sightings of this picture, first ${sib[0].d}:</p><ul class="small">${sib.slice(0,12).map(x=>`<li>${x.d} <a href="${esc(x.u)}" rel="noopener nofollow" target="_blank">${esc(x.a)}</a></li>`).join('')}</ul>`:''}`;
- dlg.showModal()}
+async function page(){const me=turn,ids=list.slice(shown,shown+PAGE);more.disabled=true;
+ try{const its=await rows(ids);if(me!==turn)return;const f=document.createDocumentFragment();for(const it of its)f.appendChild(tile(it));
+  wall.appendChild(f);shown+=ids.length}catch(e){if(me!==turn)return;count.textContent='Some pictures did not load. Press More to try again.'}
+ more.disabled=false;more.hidden=shown>=list.length}
+async function open(it){dlg.querySelector('img').src=`${M}/img/${it.s}.jpg`;
+ const first=`<p><b>${it.d}</b> · ${esc(it.a)} · <a href="${esc(it.u)}" rel="noopener nofollow" target="_blank">source</a></p><p>${esc(it.h)}</p>
+ <p class="small mute">thing: ${esc(it.t)} (${it.ts}) · face match ${it.r} · doom ${it.doom}${it.e?` · likes+reposts ${it.e}`:''}</p>`;
+ const body=dlg.querySelector('.body');body.innerHTML=first;dlg.dataset.i=it.i;dlg.showModal();
+ if(it.fn>1){const sib=[];for(let i=H.n-1;i>=0;i--)if(fam[i]===fam[it.i])sib.push(i);
+  try{const got=await rows(sib.slice(0,12));if(+dlg.dataset.i===it.i)body.innerHTML=first+`<p class="small">${sib.length.toLocaleString()} sightings of this picture, first ${date(sib[0])}:</p><ul class="small">${got.map(x=>`<li>${x.d} <a href="${esc(x.u)}" rel="noopener nofollow" target="_blank">${esc(x.a)}</a></li>`).join('')}</ul>`}catch(e){}}}
 dlg.querySelector('.x').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
 for(const c of document.querySelectorAll('.chip'))c.onclick=()=>{const t=c.dataset.t;on.has(t)?on.delete(t):on.add(t);c.setAttribute('aria-pressed',on.has(t));apply()};
-for(const id of ['#sort','#year','#fold'])$(id).onchange=apply;$('#q').oninput=apply;more.onclick=page;apply();
+let wait;for(const id of ['#sort','#year','#fold'])$(id).onchange=apply;$('#q').oninput=()=>{clearTimeout(wait);wait=setTimeout(apply,250)};more.onclick=page;apply();
 })();
 """
 
@@ -506,9 +551,10 @@ The branching ratio is the share of sightings set off by an earlier one; the dec
 
 
 def data_page(m):
+    rows = f"{MEDIA_URL}/data/{BUILD}"
     body = f"""<h1>Data<span class="th" lang="th">ข้อมูล</span></h1>
-<p>Each wall's rows: <a href="left.json">left.json</a> · <a href="right.json">right.json</a> · <a href="thing.json">thing.json</a> ·
-<a href="face.json">face.json</a> · the math: <a href="math.json">math.json</a>.</p>
+<p>Each wall's rows: <a href="{rows}/left.json">left.json</a> · <a href="{rows}/right.json">right.json</a> · <a href="{rows}/thing.json">thing.json</a> ·
+<a href="{rows}/face.json">face.json</a> · the math: <a href="math.json">math.json</a>.</p>
 <p>Fields: <code>s</code> picture sha1 · <code>d</code> date · <code>u</code> source · <code>a</code> account or site ·
 <code>h</code> headline or post text · <code>t</code> thing label · <code>ts</code> share of CLIP mass on thing labels ·
 <code>r</code> face match to RFK Jr. · <code>doom</code> · <code>e</code> likes+reposts+quotes (Bluesky) · <code>p</code> perceptual hash.</p>

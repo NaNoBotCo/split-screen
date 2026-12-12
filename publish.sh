@@ -1,5 +1,6 @@
 #!/bin/bash
-# Numbers, pages, card, checks; then build/site → docs/. GitHub Pages serves docs/ from main.
+# Numbers, pages, card, checks; new pictures and this build's rows → Cloudflare storage; then build/site → docs/.
+# GitHub Pages serves docs/ from main; the pictures and rows come from media/worker.js.
 #
 #   ./publish.sh
 #
@@ -19,6 +20,7 @@ fi
 if grep -rl "/Users/" build/site >/dev/null 2>&1; then
   echo "REFUSED: host paths found in build/site"; exit 2
 fi
+$PY tools/upload.py
 # GitHub's limits: 100 MB for one file, 1 GB for a Pages site. Over either, the push fails after docs/ is already replaced.
 big=$(find build/site -type f -size +95M | head -3); size=$(du -sm build/site | cut -f1)
 if [ -n "$big" ] || [ "$size" -gt 950 ]; then
