@@ -197,7 +197,7 @@ def main():
         words = " ".join(x for x in (head, text) if x)
         dscore, hits = doom.score(words)
         walls[klass].append({"s": sha, "d": at[:10], "u": url, "a": author if src == "bsky" else domain,
-                             "src": src, "h": (((text or head) if src == "bsky" else (head or text)) or "")[:280], "t": thing, "ts": round(tscore or 0, 3),
+                             "src": src, "h": (((text or head) if src == "bsky" else (head or text)) or "")[:280], "t": thing or "", "ts": round(tscore or 0, 3),
                              "r": round(rfk or 0, 3), "doom": dscore, "e": eng, "p": ph})
     for w in WALLS:
         items = sorted(walls[w[1]], key=lambda x: x["d"], reverse=True)
@@ -248,7 +248,7 @@ one composite and its recrops, matched by <dfn title="a 64-bit fingerprint of ho
     page("index.html", "Split Screen — RFK Jr. beside the thing", "A catalog of split-screen pictures: RFK Jr. on one side, a food or drug on the other, doom headline below.", body)
 
     for slug, klass, en, th, line in WALLS:
-        opts = sorted({x["t"] for x in walls[klass]})
+        opts = sorted({x["t"] for x in walls[klass] if x["t"]})   # some pictures have no thing named
         chips = "".join(f'<button class="chip" data-t="{esc(t)}" aria-pressed="false">{esc(t)} <span lang="th">{esc(THING_TH.get(t, ""))}</span></button>'
                         for t in opts) if klass != "rfk_only" else ""
         years = sorted({x["d"][:4] for x in walls[klass]})
