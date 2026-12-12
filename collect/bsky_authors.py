@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import time
+from contextlib import closing
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -91,7 +92,8 @@ def feed(s, con, actor: str, since: dt.date) -> int:
 
 
 def snowball(con) -> list[str]:
-    rows = con.execute("""SELECT DISTINCT i.author, i.link_url FROM items i JOIN vision v ON v.sha1 = i.sha1
+    # CROSS JOIN reads vision first: about a minute, where starting from items takes an hour
+    rows = con.execute("""SELECT DISTINCT i.author, i.link_url FROM vision v CROSS JOIN items i ON i.sha1 = v.sha1
                           WHERE v.klass IN ('rfk_left','rfk_right') AND i.source = 'bsky'""").fetchall()
     out = set()
     for author, link in rows:
@@ -110,15 +112,15 @@ def main(since: dt.date, snow: bool):
     actors = list(dict.fromkeys(list(ACCOUNTS) + (snowball(con) if snow else [])))
 
     def one(a):
-        c = db.connect()
-        ss = requests.Session()
-        ss.headers.update(UA)
-        key = f"{a}|{dt.date.today()}"
-        if db.done(c, "bsky_author", key):
-            return
-        n = feed(ss, c, a, since)
-        db.mark(c, "bsky_author", key, n)
-        print(f"account {a} images={n}", flush=True)
+        # closed by hand: left to Python, a run of accounts already done today opens more files than the system allows
+        with closing(db.connect()) as c, requests.Session() as ss:
+            ss.headers.update(UA)
+            key = f"{a}|{dt.date.today()}"
+            if db.done(c, "bsky_author", key):
+                return
+            n = feed(ss, c, a, since)
+            db.mark(c, "bsky_author", key, n)
+            print(f"account {a} images={n}", flush=True)
 
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(6) as ex:
