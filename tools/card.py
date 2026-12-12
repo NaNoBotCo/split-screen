@@ -11,6 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "build" / "site"
+MEDIA = ROOT / "build" / "media" / "data"
+THUMBS = ROOT / "data" / "thumbs"
 W, H = 1200, 630
 BG = (11, 11, 15)
 INK = (244, 241, 234)
@@ -31,14 +33,17 @@ def font(path, size, index=0):
 def tiles(slugs=("left", "right", "thing", "face")):
     out = []
     for slug in slugs:
-        p = SITE / "data" / f"{slug}.json"
-        if p.exists():
+        p = next(iter(sorted(MEDIA.glob(f"*/{slug}.json"), reverse=True)), None)
+        if p:
             rows = sorted(json.loads(p.read_text()), key=lambda x: -x["doom"])
             seen = set()
             for x in rows:
-                if x["s"] not in seen and (SITE / "img" / f"{x['s']}.jpg").exists():
+                t = THUMBS / f"{x['s']}.jpg"
+                if x["s"] not in seen and t.exists():
                     seen.add(x["s"])
-                    out.append(SITE / "img" / f"{x['s']}.jpg")
+                    out.append(t)
+                    if len(out) >= 24:
+                        break
         if len(out) >= 24:
             break
     return out[:24]
@@ -107,5 +112,11 @@ def build_pages():
 
 
 if __name__ == "__main__":
+    if not Path(COND).exists():   # the cards are drawn with the Mac's typefaces; elsewhere the last ones stay
+        import shutil
+        shutil.copy(ROOT / "docs" / "card.jpg", SITE / "card.jpg")
+        shutil.copytree(ROOT / "docs" / "cards", SITE / "cards", dirs_exist_ok=True)
+        print("cards: as they were")
+        raise SystemExit
     build()
     build_pages()
