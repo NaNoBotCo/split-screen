@@ -19,6 +19,11 @@ fi
 if grep -rl "/Users/" build/site >/dev/null 2>&1; then
   echo "REFUSED: host paths found in build/site"; exit 2
 fi
+# GitHub's limits: 100 MB for one file, 1 GB for a Pages site. Over either, the push fails after docs/ is already replaced.
+big=$(find build/site -type f -size +95M | head -3); size=$(du -sm build/site | cut -f1)
+if [ -n "$big" ] || [ "$size" -gt 950 ]; then
+  echo "REFUSED: too big for GitHub Pages, ${size} MB. Files over 95 MB: ${big:-none}"; exit 5
+fi
 rm -rf docs
 cp -R build/site docs
 touch docs/.nojekyll

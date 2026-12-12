@@ -182,7 +182,10 @@ def hawkes(times_days):
         for ti in t:
             if prev is not None:
                 A = math.exp(-b * (ti - prev)) * (1 + A)
-            ll += math.log(mu + a * b * A)
+            rate = mu + a * b * A
+            if rate <= 0:      # the search tried a rate of zero: impossible, as the post at ti exists
+                return 1e12
+            ll += math.log(rate)
             prev = ti
         comp = mu * T + a * np.sum(1 - np.exp(-b * (T - t)))
         return -(ll - comp)
