@@ -45,10 +45,14 @@ def main():
     rclone("copy", str(ROWS / build), f"{BUCKET}/data/{build}")
     for wall in ("left", "right", "thing", "face"):
         for ext in ("json", "idx", "words", "dir"):
-            q = urllib.request.Request(f"{MEDIA_URL}/data/{build}/{wall}.{ext}", method="HEAD", headers={"user-agent": "split-screen-upload"})
-            size = int(urllib.request.urlopen(q, timeout=30).headers["content-length"])
-            if size != (ROWS / build / f"{wall}.{ext}").stat().st_size:
-                sys.exit(f"{wall}.{ext}: {size} bytes outside, not what was sent")
+            sent, url = ROWS / build / f"{wall}.{ext}", f"{MEDIA_URL}/data/{build}/{wall}.{ext}"
+            packed = ext in ("idx", "dir")   # Cloudflare gives no length for gzip files: read those whole
+            q = urllib.request.Request(url, method="GET" if packed else "HEAD",
+                                       headers={"user-agent": "split-screen-upload", "accept-encoding": "gzip" if packed else "identity"})
+            with urllib.request.urlopen(q, timeout=60) as r:
+                same = r.read() == sent.read_bytes() if packed else int(r.headers.get("content-length") or -1) == sent.stat().st_size
+            if not same:
+                sys.exit(f"{wall}.{ext}: what comes back from storage is not what was sent")
     for old in sorted(x.strip("/") for x in rclone("lsf", f"{BUCKET}/data", "--dirs-only").split())[:-KEEP]:
         rclone("purge", f"{BUCKET}/data/{old}")
     print(f"storage: rows {build}, {len(list(THUMBS.glob('*.jpg')))} pictures, {time.time() - t:.0f} s")
