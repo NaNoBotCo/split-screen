@@ -1,29 +1,29 @@
 {
- "built": "2026-12-29T02:34+00:00",
+ "built": "2026-12-29T13:07+00:00",
  "window": [
   "2023-09-26",
   "2026-12-29"
  ],
- "items_catalogued": 7975912,
- "pictures_looked_at": 1160255,
- "sightings_scored": 1836776,
+ "items_catalogued": 7995146,
+ "pictures_looked_at": 1167995,
+ "sightings_scored": 1852599,
  "thing_stories": {
-  "pictures": 1158953,
-  "with_his_face": 37624,
-  "rfk_left": 1297,
-  "rfk_right": 1248,
-  "thing_alone": 240832,
-  "share_face": 0.0325,
+  "pictures": 1166662,
+  "with_his_face": 38397,
+  "rfk_left": 1314,
+  "rfk_right": 1250,
+  "thing_alone": 242530,
+  "share_face": 0.0329,
   "share_face_ci": [
-   0.0321,
-   0.0328
+   0.0326,
+   0.0332
   ],
   "share_left": 0.0011,
   "share_left_ci": [
    0.0011,
    0.0012
   ],
-  "left_given_face_and_thing": 0.5096,
+  "left_given_face_and_thing": 0.5125,
   "thing_pictures_with_him_beside": 0.0105,
   "thing_pictures_with_him_beside_ci": [
    0.0101,
@@ -31,94 +31,99 @@
   ],
   "by_outlet": {
    "youtu.be": {
-    "pictures": 39755,
-    "rfk_left": 80,
+    "pictures": 40054,
+    "rfk_left": 81,
     "share_left": 0.002
    },
    "youtube.com": {
-    "pictures": 43309,
+    "pictures": 43553,
     "rfk_left": 72,
     "share_left": 0.0017
    },
    "nypost.com": {
-    "pictures": 9382,
+    "pictures": 9400,
     "rfk_left": 40,
     "share_left": 0.0043
    },
    "substack.com": {
-    "pictures": 3744,
+    "pictures": 3783,
     "rfk_left": 33,
-    "share_left": 0.0088
+    "share_left": 0.0087
    },
    "thedailybeast.com": {
-    "pictures": 1244,
+    "pictures": 1254,
     "rfk_left": 32,
-    "share_left": 0.0257
+    "share_left": 0.0255
    },
    "threads.com": {
-    "pictures": 4059,
-    "rfk_left": 30,
-    "share_left": 0.0074
+    "pictures": 4098,
+    "rfk_left": 31,
+    "share_left": 0.0076
    },
    "thebulwark.com": {
-    "pictures": 591,
+    "pictures": 622,
     "rfk_left": 28,
-    "share_left": 0.0474
+    "share_left": 0.045
    },
    "open.substack.com": {
-    "pictures": 11869,
+    "pictures": 12029,
     "rfk_left": 24,
     "share_left": 0.002
    },
    "nytimes.com": {
-    "pictures": 10151,
+    "pictures": 10236,
     "rfk_left": 21,
     "share_left": 0.0021
    },
+   "apple.news": {
+    "pictures": 5043,
+    "rfk_left": 21,
+    "share_left": 0.0042
+   },
    "x.com": {
-    "pictures": 1513,
+    "pictures": 1515,
     "rfk_left": 20,
     "share_left": 0.0132
    },
    "yahoo.com": {
-    "pictures": 6268,
+    "pictures": 6330,
     "rfk_left": 18,
-    "share_left": 0.0029
-   },
-   "apple.news": {
-    "pictures": 5005,
-    "rfk_left": 18,
-    "share_left": 0.0036
+    "share_left": 0.0028
    },
    "huffpost.com": {
-    "pictures": 3066,
+    "pictures": 3093,
     "rfk_left": 17,
     "share_left": 0.0055
    },
    "politico.com": {
-    "pictures": 1819,
+    "pictures": 1834,
     "rfk_left": 16,
-    "share_left": 0.0088
+    "share_left": 0.0087
    },
    "motherjones.com": {
-    "pictures": 1251,
+    "pictures": 1252,
     "rfk_left": 16,
     "share_left": 0.0128
    },
    "rawstory.com": {
-    "pictures": 4266,
+    "pictures": 4279,
     "rfk_left": 14,
     "share_left": 0.0033
    },
    "dlvr.it": {
-    "pictures": 16909,
+    "pictures": 17064,
+    "rfk_left": 13,
+    "share_left": 0.0008
+   },
+   "theguardian.com": {
+    "pictures": 15775,
     "rfk_left": 13,
     "share_left": 0.0008
    },
    "l.smartnews.com": {
-    "pictures": 2916,
-    "rfk_left": 11,
-    "share_left": 0.0038
+    "pictures": 2943,
+    "rfk_left": 12,
+    "share_left": 0.0041
    },
    "ms.now": {
     "pictures": 780,
@@ -126,62 +131,62 @@
     "share_left": 0.0141
    },
    "wired.com": {
-    "pictures": 1158,
+    "pictures": 1163,
     "rfk_left": 11,
     "share_left": 0.0095
    },
    "futurism.com": {
-    "pictures": 408,
+    "pictures": 410,
     "rfk_left": 11,
-    "share_left": 0.027
+    "share_left": 0.0268
    },
    "statnews.com": {
-    "pictures": 5350,
+    "pictures": 5397,
     "rfk_left": 10,
     "share_left": 0.0019
    },
    "cnn.com": {
-    "pictures": 3240,
+    "pictures": 3275,
     "rfk_left": 10,
     "share_left": 0.0031
    },
    "washingtonpost.com": {
-    "pictures": 3122,
+    "pictures": 3190,
     "rfk_left": 9,
-    "share_left": 0.0029
-   },
-   "theguardian.com": {
-    "pictures": 15639,
-    "rfk_left": 9,
-    "share_left": 0.0006
+    "share_left": 0.0028
    },
    "grist.org": {
-    "pictures": 161,
+    "pictures": 163,
     "rfk_left": 9,
-    "share_left": 0.0559
+    "share_left": 0.0552
    },
    "dailymail.co.uk": {
-    "pictures": 28251,
+    "pictures": 28257,
     "rfk_left": 8,
     "share_left": 0.0003
    },
-   "usatoday.com": {
-    "pictures": 2351,
+   "bit.ly": {
+    "pictures": 16764,
     "rfk_left": 8,
-    "share_left": 0.0034
+    "share_left": 0.0005
+   },
+   "usatoday.com": {
+    "pictures": 2397,
+    "rfk_left": 8,
+    "share_left": 0.0033
    },
    "people.com": {
-    "pictures": 1097,
+    "pictures": 1106,
     "rfk_left": 8,
-    "share_left": 0.0073
+    "share_left": 0.0072
    },
    "mediaite.com": {
-    "pictures": 608,
+    "pictures": 624,
     "rfk_left": 8,
-    "share_left": 0.0132
+    "share_left": 0.0128
    },
    "ground.news": {
-    "pictures": 856,
+    "pictures": 864,
     "rfk_left": 8,
     "share_left": 0.0093
    },
@@ -195,33 +200,28 @@
     "rfk_left": 8,
     "share_left": 0.0299
    },
-   "bit.ly": {
-    "pictures": 16696,
-    "rfk_left": 7,
-    "share_left": 0.0004
-   },
    "nbcnews.com": {
-    "pictures": 8284,
+    "pictures": 8333,
     "rfk_left": 7,
     "share_left": 0.0008
    },
    "thehill.com": {
-    "pictures": 1325,
+    "pictures": 1328,
     "rfk_left": 7,
     "share_left": 0.0053
    },
    "twp.ai": {
-    "pictures": 1334,
+    "pictures": 1354,
     "rfk_left": 7,
     "share_left": 0.0052
    },
    "propublica.org": {
-    "pictures": 1119,
+    "pictures": 1133,
     "rfk_left": 7,
-    "share_left": 0.0063
+    "share_left": 0.0062
    },
    "axios.com": {
-    "pictures": 1479,
+    "pictures": 1503,
     "rfk_left": 7,
     "share_left": 0.0047
    },
@@ -231,7 +231,7 @@
     "share_left": 0.05
    },
    "tiktok.com": {
-    "pictures": 3902,
+    "pictures": 3931,
     "rfk_left": 6,
     "share_left": 0.0015
    },
@@ -241,19 +241,24 @@
     "share_left": 0.0027
    },
    "childrenshealthdefense.org": {
-    "pictures": 759,
+    "pictures": 764,
     "rfk_left": 6,
     "share_left": 0.0079
    },
+   "media.tenor.com": {
+    "pictures": 64182,
+    "rfk_left": 6,
+    "share_left": 0.0001
+   },
    "reason.com": {
-    "pictures": 200,
+    "pictures": 201,
     "rfk_left": 5,
-    "share_left": 0.025
+    "share_left": 0.0249
    },
    "wapo.st": {
-    "pictures": 1075,
+    "pictures": 1101,
     "rfk_left": 5,
-    "share_left": 0.0047
+    "share_left": 0.0045
    },
    "geneticliteracyproject.org": {
     "pictures": 95,
@@ -261,24 +266,19 @@
     "share_left": 0.0526
    },
    "notus.org": {
-    "pictures": 334,
+    "pictures": 397,
     "rfk_left": 5,
-    "share_left": 0.015
+    "share_left": 0.0126
    },
    "msnbc.com": {
-    "pictures": 692,
+    "pictures": 719,
     "rfk_left": 5,
-    "share_left": 0.0072
+    "share_left": 0.007
    },
    "thetyee.ca": {
-    "pictures": 277,
+    "pictures": 304,
     "rfk_left": 5,
-    "share_left": 0.0181
-   },
-   "media.tenor.com": {
-    "pictures": 63646,
-    "rfk_left": 5,
-    "share_left": 0.0001
+    "share_left": 0.0164
    },
    "chaser.com.au": {
     "pictures": 8,
@@ -286,32 +286,32 @@
     "share_left": 0.625
    },
    "aol.com": {
-    "pictures": 1219,
+    "pictures": 1225,
     "rfk_left": 4,
     "share_left": 0.0033
    },
    "buff.ly": {
-    "pictures": 4350,
+    "pictures": 4400,
     "rfk_left": 4,
     "share_left": 0.0009
    },
    "flip.it": {
-    "pictures": 1041,
+    "pictures": 1055,
     "rfk_left": 4,
     "share_left": 0.0038
    },
    "medpagetoday.com": {
-    "pictures": 2198,
+    "pictures": 2219,
     "rfk_left": 4,
     "share_left": 0.0018
    },
    "actionnetwork.org": {
-    "pictures": 304,
+    "pictures": 313,
     "rfk_left": 4,
-    "share_left": 0.0132
+    "share_left": 0.0128
    },
    "newscientist.com": {
-    "pictures": 482,
+    "pictures": 483,
     "rfk_left": 4,
     "share_left": 0.0083
    },
@@ -326,9 +326,9 @@
     "share_left": 0.3077
    },
    "wtvr.com": {
-    "pictures": 69,
+    "pictures": 70,
     "rfk_left": 4,
-    "share_left": 0.058
+    "share_left": 0.0571
    },
    "lawfaremedia.org": {
     "pictures": 6,
@@ -341,17 +341,17 @@
     "share_left": 0.0001
    },
    "dailykos.com": {
-    "pictures": 2398,
+    "pictures": 2417,
     "rfk_left": 3,
-    "share_left": 0.0013
+    "share_left": 0.0012
    },
    "share.google": {
-    "pictures": 4122,
+    "pictures": 4123,
     "rfk_left": 3,
     "share_left": 0.0007
    },
    "foxnews.com": {
-    "pictures": 1207,
+    "pictures": 1211,
     "rfk_left": 3,
     "share_left": 0.0025
    },
@@ -366,39 +366,39 @@
     "share_left": 0.0588
    },
    "semafor.com": {
-    "pictures": 148,
+    "pictures": 150,
     "rfk_left": 3,
-    "share_left": 0.0203
+    "share_left": 0.02
    },
    "theonion.com": {
-    "pictures": 479,
+    "pictures": 482,
     "rfk_left": 3,
-    "share_left": 0.0063
+    "share_left": 0.0062
    },
    "wonkette.com": {
-    "pictures": 278,
+    "pictures": 283,
     "rfk_left": 3,
-    "share_left": 0.0108
+    "share_left": 0.0106
    },
    "lawyersgunsmoneyblog.com": {
-    "pictures": 213,
+    "pictures": 214,
     "rfk_left": 3,
-    "share_left": 0.0141
+    "share_left": 0.014
    },
    "nbcwashington.com": {
-    "pictures": 165,
+    "pictures": 166,
     "rfk_left": 3,
-    "share_left": 0.0182
+    "share_left": 0.0181
    },
    "jezebel.com": {
-    "pictures": 231,
+    "pictures": 234,
     "rfk_left": 3,
-    "share_left": 0.013
+    "share_left": 0.0128
    },
    "mockpaperscissors.com": {
-    "pictures": 60,
+    "pictures": 61,
     "rfk_left": 3,
-    "share_left": 0.05
+    "share_left": 0.0492
    },
    "the74million.org": {
     "pictures": 67,
@@ -411,9 +411,9 @@
     "share_left": 0.1364
    },
    "protectourcare.org": {
-    "pictures": 30,
+    "pictures": 32,
     "rfk_left": 3,
-    "share_left": 0.1
+    "share_left": 0.0938
    },
    "badfaithtimes.com": {
     "pictures": 13,
@@ -421,52 +421,52 @@
     "share_left": 0.2308
    },
    "go.shr.lc": {
-    "pictures": 41,
+    "pictures": 43,
     "rfk_left": 3,
-    "share_left": 0.0732
+    "share_left": 0.0698
    },
    "breitbart.com": {
-    "pictures": 184,
+    "pictures": 185,
     "rfk_left": 2,
-    "share_left": 0.0109
+    "share_left": 0.0108
    },
    "independent.co.uk": {
-    "pictures": 3132,
+    "pictures": 3153,
     "rfk_left": 2,
     "share_left": 0.0006
    },
    "trib.al": {
-    "pictures": 1877,
+    "pictures": 1879,
     "rfk_left": 2,
     "share_left": 0.0011
    },
    "reddit.com": {
-    "pictures": 2197,
+    "pictures": 2208,
     "rfk_left": 2,
     "share_left": 0.0009
    },
    "bloomberg.com": {
-    "pictures": 1031,
+    "pictures": 1035,
     "rfk_left": 2,
     "share_left": 0.0019
    },
    "newsweek.com": {
-    "pictures": 1970,
+    "pictures": 1989,
     "rfk_left": 2,
     "share_left": 0.001
    },
    "newsnationnow.com": {
-    "pictures": 490,
+    "pictures": 491,
     "rfk_left": 2,
     "share_left": 0.0041
    },
    "byteseu.com": {
-    "pictures": 1125,
+    "pictures": 1129,
     "rfk_left": 2,
     "share_left": 0.0018
    },
    "share.newsbreak.com": {
-    "pictures": 2148,
+    "pictures": 2174,
     "rfk_left": 2,
     "share_left": 0.0009
    },
@@ -476,7 +476,7 @@
     "share_left": 0.0032
    },
    "cbsnews.com": {
-    "pictures": 10708,
+    "pictures": 10749,
     "rfk_left": 2,
     "share_left": 0.0002
    },
@@ -491,14 +491,19 @@
     "share_left": 0.008
    },
    "snopes.com": {
-    "pictures": 527,
+    "pictures": 530,
     "rfk_left": 2,
     "share_left": 0.0038
    },
    "wcvb.com": {
-    "pictures": 287,
+    "pictures": 288,
     "rfk_left": 2,
-    "share_left": 0.007
+    "share_left": 0.0069
+   },
+   "patch.com": {
+    "pictures": 565,
+    "rfk_left": 2,
+    "share_left": 0.0035
    },
    "defector.com": {
     "pictures": 181,
@@ -511,9 +516,9 @@
     "share_left": 0.0112
    },
    "theweek.com": {
-    "pictures": 198,
+    "pictures": 200,
     "rfk_left": 2,
-    "share_left": 0.0101
+    "share_left": 0.01
    },
    "meidasnews.com": {
     "pictures": 69,
@@ -561,22 +566,22 @@
     "share_left": 0.0952
    },
    "diningandcooking.com": {
-    "pictures": 2626,
+    "pictures": 2645,
     "rfk_left": 1,
     "share_left": 0.0004
    },
    "latimes.com": {
-    "pictures": 964,
+    "pictures": 972,
     "rfk_left": 1,
     "share_left": 0.001
    },
    "nature.com": {
-    "pictures": 2313,
+    "pictures": 2333,
     "rfk_left": 1,
     "share_left": 0.0004
    },
    "m.youtube.com": {
-    "pictures": 1601,
+    "pictures": 1610,
     "rfk_left": 1,
     "share_left": 0.0006
    },
@@ -586,9 +591,9 @@
     "share_left": 0.0004
    },
    "rumble.com": {
-    "pictures": 420,
+    "pictures": 430,
     "rfk_left": 1,
-    "share_left": 0.0024
+    "share_left": 0.0023
    },
    "freeaitoolsayoob.com": {
     "pictures": 318,
@@ -596,12 +601,12 @@
     "share_left": 0.0031
    },
    "newrepublic.com": {
-    "pictures": 1291,
+    "pictures": 1314,
     "rfk_left": 1,
     "share_left": 0.0008
    },
    "reuters.com": {
-    "pictures": 3244,
+    "pictures": 3281,
     "rfk_left": 1,
     "share_left": 0.0003
    },
@@ -611,7 +616,7 @@
     "share_left": 0.0052
    },
    "edition.cnn.com": {
-    "pictures": 476,
+    "pictures": 481,
     "rfk_left": 1,
     "share_left": 0.0021
    },
@@ -621,42 +626,42 @@
     "share_left": 0.0078
    },
    "spreaker.com": {
-    "pictures": 391,
+    "pictures": 392,
     "rfk_left": 1,
     "share_left": 0.0026
    },
    "linkedin.com": {
-    "pictures": 1062,
+    "pictures": 1067,
     "rfk_left": 1,
     "share_left": 0.0009
    },
    "gizmodo.com": {
-    "pictures": 777,
+    "pictures": 785,
     "rfk_left": 1,
     "share_left": 0.0013
    },
    "today.com": {
-    "pictures": 6246,
+    "pictures": 6249,
     "rfk_left": 1,
     "share_left": 0.0002
    },
    "abc7chicago.com": {
-    "pictures": 263,
+    "pictures": 268,
     "rfk_left": 1,
-    "share_left": 0.0038
+    "share_left": 0.0037
    },
    "bostonglobe.com": {
-    "pictures": 549,
+    "pictures": 551,
     "rfk_left": 1,
     "share_left": 0.0018
    },
    "wsj.com": {
-    "pictures": 1352,
+    "pictures": 1356,
     "rfk_left": 1,
     "share_left": 0.0007
    },
    "reut.rs": {
-    "pictures": 1188,
+    "pictures": 1190,
     "rfk_left": 1,
     "share_left": 0.0008
    },
@@ -666,9 +671,9 @@
     "share_left": 0.012
    },
    "eu.usatoday.com": {
-    "pictures": 31,
+    "pictures": 35,
     "rfk_left": 1,
-    "share_left": 0.0323
+    "share_left": 0.0286
    },
    "celinegounder.com": {
     "pictures": 39,
@@ -676,14 +681,14 @@
     "share_left": 0.0256
    },
    "businessinsider.com": {
-    "pictures": 3886,
+    "pictures": 3891,
     "rfk_left": 1,
     "share_left": 0.0003
    },
    "newser.com": {
-    "pictures": 104,
+    "pictures": 105,
     "rfk_left": 1,
-    "share_left": 0.0096
+    "share_left": 0.0095
    },
    "resist47.news": {
     "pictures": 101,
@@ -696,9 +701,9 @@
     "share_left": 0.0185
    },
    "nationaljournal.com": {
-    "pictures": 32,
+    "pictures": 33,
     "rfk_left": 1,
-    "share_left": 0.0312
+    "share_left": 0.0303
    },
    "c.org": {
     "pictures": 227,
@@ -711,27 +716,27 @@
     "share_left": 0.0286
    },
    "thefocalpoints.com": {
-    "pictures": 224,
+    "pictures": 227,
     "rfk_left": 1,
-    "share_left": 0.0045
+    "share_left": 0.0044
    },
    "fastcompany.com": {
-    "pictures": 330,
+    "pictures": 332,
     "rfk_left": 1,
     "share_left": 0.003
    },
    "thegatewaypundit.com": {
-    "pictures": 163,
+    "pictures": 164,
     "rfk_left": 1,
     "share_left": 0.0061
    },
    "radaronline.com": {
-    "pictures": 272,
+    "pictures": 274,
     "rfk_left": 1,
-    "share_left": 0.0037
+    "share_left": 0.0036
    },
    "salon.com": {
-    "pictures": 1424,
+    "pictures": 1445,
     "rfk_left": 1,
     "share_left": 0.0007
    },
@@ -746,7 +751,7 @@
     "share_left": 0.0149
    },
    "politifact.com": {
-    "pictures": 278,
+    "pictures": 280,
     "rfk_left": 1,
     "share_left": 0.0036
    },
@@ -766,14 +771,14 @@
     "share_left": 0.1111
    },
    "abc7ny.com": {
-    "pictures": 132,
+    "pictures": 133,
     "rfk_left": 1,
-    "share_left": 0.0076
+    "share_left": 0.0075
    },
    "panaccindex.info": {
-    "pictures": 93,
+    "pictures": 95,
     "rfk_left": 1,
-    "share_left": 0.0108
+    "share_left": 0.0105
    },
    "contrariannews.org": {
     "pictures": 60,
@@ -781,7 +786,7 @@
     "share_left": 0.0167
    },
    "sltrib.com": {
-    "pictures": 409,
+    "pictures": 410,
     "rfk_left": 1,
     "share_left": 0.0024
    },
@@ -811,14 +816,14 @@
     "share_left": 0.1111
    },
    "f24.my": {
-    "pictures": 114,
+    "pictures": 115,
     "rfk_left": 1,
-    "share_left": 0.0088
+    "share_left": 0.0087
    },
    "spr.ly": {
-    "pictures": 106,
+    "pictures": 110,
     "rfk_left": 1,
-    "share_left": 0.0094
+    "share_left": 0.0091
    },
    "aap.com.au": {
     "pictures": 29,
@@ -826,7 +831,7 @@
     "share_left": 0.0345
    },
    "buzzfeed.com": {
-    "pictures": 133,
+    "pictures": 134,
     "rfk_left": 1,
     "share_left": 0.0075
    },
@@ -841,14 +846,14 @@
     "share_left": 0.0455
    },
    "politizoom.com": {
-    "pictures": 94,
+    "pictures": 97,
     "rfk_left": 1,
-    "share_left": 0.0106
+    "share_left": 0.0103
    },
    "katiecouric.com": {
-    "pictures": 59,
+    "pictures": 60,
     "rfk_left": 1,
-    "share_left": 0.0169
+    "share_left": 0.0167
    },
    "theshovel.com.au": {
     "pictures": 23,
@@ -861,9 +866,9 @@
     "share_left": 0.0323
    },
    "balloon-juice.com": {
-    "pictures": 42,
+    "pictures": 43,
     "rfk_left": 1,
-    "share_left": 0.0238
+    "share_left": 0.0233
    },
    "notthebee.com": {
     "pictures": 16,
@@ -906,9 +911,9 @@
     "share_left": 0.0123
    },
    "inquisitr.com": {
-    "pictures": 43,
+    "pictures": 44,
     "rfk_left": 1,
-    "share_left": 0.0233
+    "share_left": 0.0227
    },
    "wutshot.com": {
     "pictures": 16,
@@ -916,9 +921,9 @@
     "share_left": 0.0625
    },
    "roosterjournal.com": {
-    "pictures": 73,
+    "pictures": 74,
     "rfk_left": 1,
-    "share_left": 0.0137
+    "share_left": 0.0135
    },
    "religiondispatches.org": {
     "pictures": 20,
@@ -946,9 +951,14 @@
     "share_left": 0.0435
    },
    "epaper.ajc.com": {
-    "pictures": 35,
+    "pictures": 36,
     "rfk_left": 1,
-    "share_left": 0.0286
+    "share_left": 0.0278
+   },
+   "suraj.world": {
+    "pictures": 104,
+    "rfk_left": 1,
+    "share_left": 0.0096
    },
    "niagara-gazette.com": {
     "pictures": 5,
@@ -986,9 +996,9 @@
     "share_left": 0.1
    },
    "vigilantfox.com": {
-    "pictures": 24,
+    "pictures": 25,
     "rfk_left": 1,
-    "share_left": 0.0417
+    "share_left": 0.04
    },
    "myoddman.com": {
     "pictures": 4,
@@ -1011,9 +1021,9 @@
     "share_left": 1.0
    },
    "accountabilityjournalism.org": {
-    "pictures": 18,
+    "pictures": 19,
     "rfk_left": 1,
-    "share_left": 0.0556
+    "share_left": 0.0526
    },
    "dumbrunner.com": {
     "pictures": 2,
@@ -1059,6 +1069,11 @@
     "pictures": 2,
     "rfk_left": 1,
     "share_left": 0.5
+   },
+   "financenewsaggregator.com": {
+    "pictures": 1,
+    "rfk_left": 1,
+    "share_left": 1.0
    }
   },
   "monthly": {
@@ -1085,7 +1100,7 @@
     ]
    },
    "2023-11": {
-    "pictures": 3899,
+    "pictures": 3901,
     "face": 75,
     "rfk_left": 2,
     "thing_alone": 648,
@@ -1118,13 +1133,13 @@
     ]
    },
    "2024-02": {
-    "pictures": 4401,
+    "pictures": 4402,
     "face": 159,
     "rfk_left": 0,
     "thing_alone": 737,
     "share_left": 0.0,
     "share_left_ci": [
-     0.0,
+     -0.0,
      0.0009
     ]
    },
@@ -1140,7 +1155,7 @@
     ]
    },
    "2024-04": {
-    "pictures": 3693,
+    "pictures": 3694,
     "face": 44,
     "rfk_left": 1,
     "thing_alone": 792,
@@ -1151,13 +1166,13 @@
     ]
    },
    "2024-05": {
-    "pictures": 3766,
+    "pictures": 3767,
     "face": 60,
     "rfk_left": 0,
     "thing_alone": 875,
     "share_left": 0.0,
     "share_left_ci": [
-     0.0,
+     -0.0,
      0.001
     ]
    },
@@ -1184,18 +1199,18 @@
     ]
    },
    "2024-08": {
-    "pictures": 3650,
+    "pictures": 3652,
     "face": 119,
     "rfk_left": 0,
     "thing_alone": 810,
     "share_left": 0.0,
     "share_left_ci": [
-     -0.0,
+     0.0,
      0.0011
     ]
    },
    "2024-09": {
-    "pictures": 4005,
+    "pictures": 4006,
     "face": 57,
     "rfk_left": 0,
     "thing_alone": 903,
@@ -1206,32 +1221,32 @@
     ]
    },
    "2024-10": {
-    "pictures": 4984,
+    "pictures": 4986,
     "face": 28,
     "rfk_left": 0,
-    "thing_alone": 1051,
+    "thing_alone": 1052,
     "share_left": 0.0,
     "share_left_ci": [
-     0.0,
+     -0.0,
      0.0008
     ]
    },
    "2024-11": {
-    "pictures": 6322,
-    "face": 183,
+    "pictures": 6327,
+    "face": 184,
     "rfk_left": 5,
     "thing_alone": 992,
     "share_left": 0.0008,
     "share_left_ci": [
      0.0003,
-     0.0019
+     0.0018
     ]
    },
    "2024-12": {
-    "pictures": 8068,
+    "pictures": 8071,
     "face": 120,
     "rfk_left": 7,
-    "thing_alone": 1167,
+    "thing_alone": 1169,
     "share_left": 0.0009,
     "share_left_ci": [
      0.0004,
@@ -1239,10 +1254,10 @@
     ]
    },
    "2025-01": {
-    "pictures": 9447,
+    "pictures": 9459,
     "face": 220,
     "rfk_left": 7,
-    "thing_alone": 1297,
+    "thing_alone": 1298,
     "share_left": 0.0007,
     "share_left_ci": [
      0.0004,
@@ -1250,7 +1265,7 @@
     ]
    },
    "2025-02": {
-    "pictures": 7753,
+    "pictures": 7760,
     "face": 206,
     "rfk_left": 7,
     "thing_alone": 964,
@@ -1261,7 +1276,7 @@
     ]
    },
    "2025-03": {
-    "pictures": 8922,
+    "pictures": 8929,
     "face": 149,
     "rfk_left": 9,
     "thing_alone": 1089,
@@ -1272,7 +1287,7 @@
     ]
    },
    "2025-04": {
-    "pictures": 9812,
+    "pictures": 9828,
     "face": 261,
     "rfk_left": 8,
     "thing_alone": 1028,
@@ -1283,21 +1298,21 @@
     ]
    },
    "2025-05": {
-    "pictures": 12281,
-    "face": 547,
-    "rfk_left": 16,
-    "thing_alone": 1780,
-    "share_left": 0.0013,
+    "pictures": 18831,
+    "face": 1315,
+    "rfk_left": 32,
+    "thing_alone": 3379,
+    "share_left": 0.0017,
     "share_left_ci": [
-     0.0008,
-     0.0021
+     0.0012,
+     0.0024
     ]
    },
    "2025-06": {
-    "pictures": 63593,
-    "face": 3305,
+    "pictures": 63584,
+    "face": 3300,
     "rfk_left": 58,
-    "thing_alone": 14557,
+    "thing_alone": 14551,
     "share_left": 0.0009,
     "share_left_ci": [
      0.0007,
@@ -1305,7 +1320,7 @@
     ]
    },
    "2025-07": {
-    "pictures": 63431,
+    "pictures": 63434,
     "face": 1779,
     "rfk_left": 37,
     "thing_alone": 15602,
@@ -1316,10 +1331,10 @@
     ]
    },
    "2025-08": {
-    "pictures": 70573,
-    "face": 4447,
+    "pictures": 70576,
+    "face": 4449,
     "rfk_left": 92,
-    "thing_alone": 16670,
+    "thing_alone": 16669,
     "share_left": 0.0013,
     "share_left_ci": [
      0.0011,
@@ -1327,7 +1342,7 @@
     ]
    },
    "2025-09": {
-    "pictures": 82664,
+    "pictures": 82666,
     "face": 6362,
     "rfk_left": 153,
     "thing_alone": 18115,
@@ -1338,10 +1353,10 @@
     ]
    },
    "2025-10": {
-    "pictures": 63951,
+    "pictures": 63968,
     "face": 1590,
     "rfk_left": 75,
-    "thing_alone": 14286,
+    "thing_alone": 14290,
     "share_left": 0.0012,
     "share_left_ci": [
      0.0009,
@@ -1349,21 +1364,21 @@
     ]
    },
    "2025-11": {
-    "pictures": 53515,
-    "face": 1255,
-    "rfk_left": 40,
-    "thing_alone": 11973,
-    "share_left": 0.0007,
+    "pictures": 53615,
+    "face": 1257,
+    "rfk_left": 41,
+    "thing_alone": 11983,
+    "share_left": 0.0008,
     "share_left_ci": [
-     0.0005,
+     0.0006,
      0.001
     ]
    },
    "2025-12": {
-    "pictures": 57813,
+    "pictures": 57820,
     "face": 1649,
     "rfk_left": 32,
-    "thing_alone": 12703,
+    "thing_alone": 12704,
     "share_left": 0.0006,
     "share_left_ci": [
      0.0004,
@@ -1371,10 +1386,10 @@
     ]
    },
    "2026-01": {
-    "pictures": 56621,
+    "pictures": 56653,
     "face": 1107,
     "rfk_left": 21,
-    "thing_alone": 12393,
+    "thing_alone": 12401,
     "share_left": 0.0004,
     "share_left_ci": [
      0.0002,
@@ -1382,10 +1397,10 @@
     ]
    },
    "2026-02": {
-    "pictures": 61157,
+    "pictures": 61202,
     "face": 1535,
     "rfk_left": 56,
-    "thing_alone": 12417,
+    "thing_alone": 12423,
     "share_left": 0.0009,
     "share_left_ci": [
      0.0007,
@@ -1393,21 +1408,21 @@
     ]
    },
    "2026-03": {
-    "pictures": 58416,
+    "pictures": 58495,
     "face": 1379,
     "rfk_left": 46,
-    "thing_alone": 11973,
+    "thing_alone": 11982,
     "share_left": 0.0008,
     "share_left_ci": [
      0.0006,
-     0.0011
+     0.001
     ]
    },
    "2026-04": {
-    "pictures": 58666,
-    "face": 1626,
+    "pictures": 58730,
+    "face": 1629,
     "rfk_left": 65,
-    "thing_alone": 12083,
+    "thing_alone": 12091,
     "share_left": 0.0011,
     "share_left_ci": [
      0.0009,
@@ -1415,10 +1430,10 @@
     ]
    },
    "2026-05": {
-    "pictures": 55756,
+    "pictures": 55824,
     "face": 1282,
     "rfk_left": 48,
-    "thing_alone": 12259,
+    "thing_alone": 12271,
     "share_left": 0.0009,
     "share_left_ci": [
      0.0006,
@@ -1426,10 +1441,10 @@
     ]
    },
    "2026-06": {
-    "pictures": 54282,
+    "pictures": 54346,
     "face": 832,
     "rfk_left": 46,
-    "thing_alone": 12601,
+    "thing_alone": 12614,
     "share_left": 0.0008,
     "share_left_ci": [
      0.0006,
@@ -1437,10 +1452,10 @@
     ]
    },
    "2026-07": {
-    "pictures": 60340,
+    "pictures": 60406,
     "face": 1042,
     "rfk_left": 66,
-    "thing_alone": 13735,
+    "thing_alone": 13748,
     "share_left": 0.0011,
     "share_left_ci": [
      0.0009,
@@ -1448,14 +1463,14 @@
     ]
    },
    "2026-08": {
-    "pictures": 72306,
-    "face": 3536,
+    "pictures": 72365,
+    "face": 3538,
     "rfk_left": 205,
-    "thing_alone": 16446,
+    "thing_alone": 16456,
     "share_left": 0.0028,
     "share_left_ci": [
      0.0025,
-     0.0033
+     0.0032
     ]
    },
    "2026-09": {
@@ -1481,10 +1496,10 @@
     ]
    },
    "2026-11": {
-    "pictures": 22507,
+    "pictures": 22783,
     "face": 148,
     "rfk_left": 10,
-    "thing_alone": 755,
+    "thing_alone": 757,
     "share_left": 0.0004,
     "share_left_ci": [
      0.0002,
@@ -1492,10 +1507,10 @@
     ]
    },
    "2026-12": {
-    "pictures": 18845,
+    "pictures": 19068,
     "face": 91,
     "rfk_left": 6,
-    "thing_alone": 742,
+    "thing_alone": 748,
     "share_left": 0.0003,
     "share_left_ci": [
      0.0001,
@@ -1504,9 +1519,9 @@
    }
   },
   "left_logit_slope_per_month": {
-   "slope": 0.0442,
+   "slope": 0.0417,
    "se": 0.0044,
-   "odds_ratio_per_year": 1.7
+   "odds_ratio_per_year": 1.65
   }
  },
  "accounts": {
@@ -1861,14 +1876,14 @@
   "officiallilsilver.bsky.social": {
    "monthly": {
     "2025-05": {
-     "pictures": 1,
+     "pictures": 5,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 0,
+     "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.7935
+      -0.0,
+      0.4345
      ],
      "left_naming_him": 0
     },
@@ -2167,14 +2182,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 7,
+     "pictures": 13,
      "rfk_left": 0,
-     "rfk_right": 0,
+     "rfk_right": 1,
      "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.3543
+      0.2281
      ],
      "left_naming_him": 0
     },
@@ -2479,14 +2494,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 4,
+     "pictures": 6,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.4899
+      0.3903
      ],
      "left_naming_him": 0
     },
@@ -2809,14 +2824,14 @@
      "left_naming_him": 1
     },
     "2025-05": {
-     "pictures": 43,
+     "pictures": 44,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.082
+      0.0803
      ],
      "left_naming_him": 0
     },
@@ -3349,14 +3364,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 12,
+     "pictures": 13,
      "rfk_left": 1,
      "rfk_right": 0,
      "thing_alone": 1,
-     "share_left": 0.0833,
+     "share_left": 0.0769,
      "share_left_ci": [
-      0.0149,
-      0.3539
+      0.0137,
+      0.3331
      ],
      "left_naming_him": 0
     },
@@ -3661,14 +3676,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 3,
+     "pictures": 7,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.5615
+      0.3543
      ],
      "left_naming_him": 0
     },
@@ -3949,14 +3964,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 20,
+     "pictures": 27,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 4,
+     "thing_alone": 7,
      "share_left": 0.0,
      "share_left_ci": [
-      -0.0,
-      0.1611
+      0.0,
+      0.1246
      ],
      "left_naming_him": 0
     },
@@ -4201,14 +4216,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 8,
+     "pictures": 22,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 4,
+     "thing_alone": 7,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.3244
+      0.1487
      ],
      "left_naming_him": 0
     },
@@ -4483,14 +4498,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 13,
+     "pictures": 35,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 6,
+     "thing_alone": 10,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.2281
+      0.0989
      ],
      "left_naming_him": 0
     },
@@ -4735,14 +4750,14 @@
   "mediaite.com": {
    "monthly": {
     "2025-05": {
-     "pictures": 1,
+     "pictures": 3,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.7935
+      0.5615
      ],
      "left_naming_him": 0
     },
@@ -4957,14 +4972,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 2,
+     "pictures": 5,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.6576
+      -0.0,
+      0.4345
      ],
      "left_naming_him": 0
     },
@@ -5239,14 +5254,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 6,
+     "pictures": 7,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.3903
+      0.3543
      ],
      "left_naming_him": 0
     },
@@ -5995,14 +6010,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 6,
+     "pictures": 7,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.3903
+      0.3543
      ],
      "left_naming_him": 0
     },
@@ -6277,14 +6292,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 20,
+     "pictures": 66,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 4,
+     "thing_alone": 16,
      "share_left": 0.0,
      "share_left_ci": [
-      -0.0,
-      0.1611
+      0.0,
+      0.055
      ],
      "left_naming_him": 0
     },
@@ -6635,14 +6650,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 28,
+     "pictures": 38,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 2,
+     "thing_alone": 4,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.1206
+      0.0918
      ],
      "left_naming_him": 0
     },
@@ -7073,14 +7088,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 77,
+     "pictures": 80,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 13,
+     "thing_alone": 14,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.0475
+      -0.0,
+      0.0458
      ],
      "left_naming_him": 0
     },
@@ -7547,14 +7562,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 183,
+     "pictures": 189,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 40,
+     "thing_alone": 42,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.0206
+      0.0199
      ],
      "left_naming_him": 0
     },
@@ -8835,14 +8850,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 3,
+     "pictures": 16,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 1,
+     "thing_alone": 3,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.5615
+      0.1936
      ],
      "left_naming_him": 0
     },
@@ -8961,14 +8976,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 10,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 1,
+     "thing_alone": 2,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.7935
+      -0.0,
+      0.2775
      ],
      "left_naming_him": 0
     },
@@ -9171,14 +9186,14 @@
   "leftonmainst.bsky.social": {
    "monthly": {
     "2025-05": {
-     "pictures": 4,
+     "pictures": 14,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 1,
+     "thing_alone": 2,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.4899
+      0.2153
      ],
      "left_naming_him": 0
     },
@@ -9895,14 +9910,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 14,
+     "pictures": 17,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 1,
+     "thing_alone": 2,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.2153
+      0.1843
      ],
      "left_naming_him": 0
     },
@@ -10201,14 +10216,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 2,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.7935
+      0.6576
      ],
      "left_naming_him": 0
     },
@@ -10631,14 +10646,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 3,
+     "pictures": 17,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 1,
+     "thing_alone": 3,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.5615
+      0.1843
      ],
      "left_naming_him": 0
     },
@@ -10913,14 +10928,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 19,
+     "pictures": 20,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.1682
+      -0.0,
+      0.1611
      ],
      "left_naming_him": 0
     },
@@ -11147,14 +11162,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 5,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.7935
+      -0.0,
+      0.4345
      ],
      "left_naming_him": 0
     },
@@ -11465,14 +11480,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 107,
+     "pictures": 110,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.0347
+      0.0337
      ],
      "left_naming_him": 0
     },
@@ -11951,14 +11966,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 126,
+     "pictures": 130,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 23,
+     "thing_alone": 24,
      "share_left": 0.0,
      "share_left_ci": [
-      -0.0,
-      0.0296
+      0.0,
+      0.0287
      ],
      "left_naming_him": 0
     },
@@ -12437,14 +12452,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 284,
+     "pictures": 291,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 58,
+     "thing_alone": 61,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.0133
+      0.013
      ],
      "left_naming_him": 0
     },
@@ -13012,14 +13027,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 14,
+     "pictures": 18,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 0,
+     "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.2153
+      0.1759
      ],
      "left_naming_him": 0
     },
@@ -13346,14 +13361,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 11,
+     "pictures": 14,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.2588
+      0.2153
      ],
      "left_naming_him": 0
     },
@@ -14678,14 +14693,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 3,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 0,
+     "thing_alone": 2,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.7935
+      0.5615
      ],
      "left_naming_him": 0
     },
@@ -14960,14 +14975,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 4,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 0,
+     "thing_alone": 1,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.7935
+      0.4899
      ],
      "left_naming_him": 0
     },
@@ -15278,14 +15293,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 35,
+     "pictures": 36,
      "rfk_left": 1,
      "rfk_right": 0,
      "thing_alone": 0,
-     "share_left": 0.0286,
+     "share_left": 0.0278,
      "share_left_ci": [
-      0.0051,
-      0.1453
+      0.0049,
+      0.1417
      ],
      "left_naming_him": 0
     },
@@ -15938,14 +15953,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 9,
+     "pictures": 10,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.2992
+      -0.0,
+      0.2775
      ],
      "left_naming_him": 0
     },
@@ -16196,14 +16211,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 3,
+     "pictures": 4,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.5615
+      0.4899
      ],
      "left_naming_him": 0
     },
@@ -16478,14 +16493,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 1,
+     "pictures": 7,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 0,
+     "thing_alone": 2,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.7935
+      0.3543
      ],
      "left_naming_him": 0
     },
@@ -17054,14 +17069,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 12,
+     "pictures": 15,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 3,
+     "thing_alone": 4,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.2425
+      -0.0,
+      0.2039
      ],
      "left_naming_him": 0
     },
@@ -17372,14 +17387,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 150,
+     "pictures": 152,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 4,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.025
+      0.0247
      ],
      "left_naming_him": 0
     },
@@ -18150,14 +18165,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 13,
+     "pictures": 15,
      "rfk_left": 0,
      "rfk_right": 0,
-     "thing_alone": 2,
+     "thing_alone": 4,
      "share_left": 0.0,
      "share_left_ci": [
-      0.0,
-      0.2281
+      -0.0,
+      0.2039
      ],
      "left_naming_him": 0
     },
@@ -18936,14 +18951,14 @@
      "left_naming_him": 0
     },
     "2025-05": {
-     "pictures": 16,
+     "pictures": 17,
      "rfk_left": 0,
      "rfk_right": 0,
      "thing_alone": 0,
      "share_left": 0.0,
      "share_left_ci": [
       0.0,
-      0.1936
+      0.1843
      ],
      "left_naming_him": 0
     },
@@ -19846,6 +19861,18 @@
   "lonecandle.bsky.social": {
    "monthly": {
     "2025-04": {
+     "pictures": 1,
+     "rfk_left": 0,
+     "rfk_right": 0,
+     "thing_alone": 0,
+     "share_left": 0.0,
+     "share_left_ci": [
+      0.0,
+      0.7935
+     ],
+     "left_naming_him": 0
+    },
+    "2025-05": {
      "pictures": 1,
      "rfk_left": 0,
      "rfk_right": 0,
@@ -21052,26 +21079,26 @@
  },
  "classes": {
   "rfk_left": {
-   "sightings": 1897,
-   "pictures": 1300,
-   "families": 617,
+   "sightings": 1932,
+   "pictures": 1317,
+   "families": 623,
    "by_source": {
-    "bsky": 1856,
+    "bsky": 1891,
     "site": 38,
     "gdelt": 3
    },
-   "doom_mean": 0.587,
+   "doom_mean": 0.585,
    "doom_mean_ci": [
-    0.557,
-    0.617
+    0.556,
+    0.613
    ],
-   "doom_share_nonzero": 0.642,
-   "reuse_gini": 0.5423,
+   "doom_share_nonzero": 0.647,
+   "reuse_gini": 0.5449,
    "reuse_powerlaw": {
-    "alpha": 2.644,
-    "xmin": 11,
-    "ks": 0.0968,
-    "n_tail": 31
+    "alpha": 2.459,
+    "xmin": 9,
+    "ks": 0.0901,
+    "n_tail": 40
    },
    "top_families": [
     {
@@ -21125,21 +21152,21 @@
    ]
   },
   "rfk_right": {
-   "sightings": 2903,
-   "pictures": 1256,
-   "families": 418,
+   "sightings": 2907,
+   "pictures": 1258,
+   "families": 419,
    "by_source": {
-    "bsky": 2860,
+    "bsky": 2864,
     "gdelt": 5,
     "site": 38
    },
-   "doom_mean": 0.484,
+   "doom_mean": 0.483,
    "doom_mean_ci": [
-    0.464,
-    0.504
+    0.463,
+    0.505
    ],
    "doom_share_nonzero": 0.648,
-   "reuse_gini": 0.7389,
+   "reuse_gini": 0.7384,
    "reuse_powerlaw": {
     "alpha": 2.083,
     "xmin": 10,
@@ -21198,11 +21225,11 @@
    ]
   },
   "thing_only": {
-   "sightings": 365396,
-   "pictures": 240854,
-   "families": 140728,
+   "sightings": 368336,
+   "pictures": 242552,
+   "families": 141489,
    "by_source": {
-    "bsky": 334232,
+    "bsky": 337172,
     "site": 31070,
     "gdelt": 94
    },
@@ -21211,17 +21238,17 @@
     0.497,
     0.502
    ],
-   "doom_share_nonzero": 0.53,
-   "reuse_gini": 0.5554,
+   "doom_share_nonzero": 0.531,
+   "reuse_gini": 0.5564,
    "reuse_powerlaw": {
-    "alpha": 2.45,
+    "alpha": 2.444,
     "xmin": 23,
-    "ks": 0.0422,
-    "n_tail": 1729
+    "ks": 0.043,
+    "n_tail": 1743
    },
    "top_families": [
     {
-     "size": 1385,
+     "size": 1390,
      "sha1": "37f64b4f55adc7dfed73f5261ef0954d708b621a"
     },
     {
@@ -21233,11 +21260,11 @@
      "sha1": "9b65346096e923c23407323a3fb12138b18b3e00"
     },
     {
-     "size": 622,
+     "size": 623,
      "sha1": "920a25c166183bb3255ba2f059977dea77009da8"
     },
     {
-     "size": 585,
+     "size": 587,
      "sha1": "f1bec92fc617a733ece4a3dcfdc53c541b57705f"
     },
     {
@@ -21245,7 +21272,7 @@
      "sha1": "6150138f9c836dd2de190aba42e48ca1f05182c3"
     },
     {
-     "size": 543,
+     "size": 545,
      "sha1": "51e5588274b3f569a7400b844fe332962dd31841"
     },
     {
@@ -21253,7 +21280,7 @@
      "sha1": "af1caf88fee06ca019452980eb4baca6bac33fed"
     },
     {
-     "size": 493,
+     "size": 494,
      "sha1": "0d8019a17b6474a8d2c25aa3859093697d28b95d"
     },
     {
@@ -21261,7 +21288,7 @@
      "sha1": "926e6833854e7d6d8fbad007647962e931f31df1"
     },
     {
-     "size": 469,
+     "size": 470,
      "sha1": "2ef1bfc0ac85c66c2284a67cd77ce761049d5013"
     },
     {
@@ -21271,26 +21298,26 @@
    ]
   },
   "rfk_only": {
-   "sightings": 70759,
-   "pictures": 35180,
-   "families": 10616,
+   "sightings": 73004,
+   "pictures": 35934,
+   "families": 10717,
    "by_source": {
-    "bsky": 67322,
+    "bsky": 69567,
     "gdelt": 969,
     "site": 2468
    },
-   "doom_mean": 0.511,
+   "doom_mean": 0.508,
    "doom_mean_ci": [
-    0.507,
-    0.516
+    0.504,
+    0.512
    ],
-   "doom_share_nonzero": 0.69,
-   "reuse_gini": 0.7409,
+   "doom_share_nonzero": 0.697,
+   "reuse_gini": 0.745,
    "reuse_powerlaw": {
-    "alpha": 2.349,
-    "xmin": 26,
-    "ks": 0.0379,
-    "n_tail": 554
+    "alpha": 2.243,
+    "xmin": 20,
+    "ks": 0.0385,
+    "n_tail": 754
    },
    "top_families": [
     {
@@ -21306,8 +21333,12 @@
      "sha1": "74a4c88e19db621fc443c663f823a2ad5a0b3a6c"
     },
     {
-     "size": 608,
+     "size": 619,
      "sha1": "e01839cf1db9b0dfd67420b0c05f94bfd360528b"
+    },
+    {
+     "size": 617,
+     "sha1": "65ca5648fd511ebd1038bcc41363e9701693850e"
     },
     {
      "size": 606,
@@ -21336,45 +21367,41 @@
     {
      "size": 307,
      "sha1": "7bb0816ccf382790b3b9ce1692c1de98ac03fb33"
-    },
-    {
-     "size": 283,
-     "sha1": "f15164dcac8b57da823fec7ba286aff01c64297f"
     }
    ]
   }
  },
  "left_vs_right": {
   "sightings": {
-   "left": 1897,
-   "right": 2903
+   "left": 1932,
+   "right": 2907
   },
   "families": {
-   "left": 617,
-   "right": 418
+   "left": 623,
+   "right": 419
   },
-  "share_left_sightings": 0.3952,
+  "share_left_sightings": 0.3993,
   "share_left_ci": [
-   0.3815,
-   0.4091
+   0.3855,
+   0.4131
   ],
-  "binom_p_sightings": 5.08e-48,
+  "binom_p_sightings": 7.76e-45,
   "beta_posterior_p_left_gt_half": 0.0,
-  "share_left_families": 0.5961,
+  "share_left_families": 0.5979,
   "share_left_families_ci": [
-   0.5659,
-   0.6256
+   0.5678,
+   0.6272
   ],
-  "binom_p_families": 6.7e-10,
+  "binom_p_families": 2.82e-10,
   "seam_x_mean": 0.4813,
   "seam_x_sd": 0.0867
  },
  "things": {
   "rfk_left": {
-   "vaccines": 695,
+   "vaccines": 727,
    "germs & disease": 209,
+   "pills & painkillers": 116,
    "raw meat": 114,
-   "pills & painkillers": 114,
    "sweeteners": 99,
    "seed oil": 64,
    "plated food": 64,
@@ -21387,8 +21414,8 @@
    "water & fluoride": 27,
    "chemicals": 27,
    "sugar": 26,
+   "soda": 26,
    "tobacco & vapes": 25,
-   "soda": 25,
    "food dye": 24,
    "energy drinks": 15,
    "eggs": 15,
@@ -21403,7 +21430,7 @@
    "alcohol": 1
   },
   "rfk_right": {
-   "vaccines": 1509,
+   "vaccines": 1512,
    "pills & painkillers": 285,
    "tobacco & vapes": 198,
    "germs & disease": 186,
@@ -21417,8 +21444,8 @@
    "energy drinks": 37,
    "plated food": 32,
    "milk": 31,
+   "seed oil": 29,
    "produce": 28,
-   "seed oil": 28,
    "eggs": 21,
    "soda": 12,
    "raw meat": 12,
@@ -21434,65 +21461,65 @@
    "donuts & cake": 1
   },
   "thing_only": {
-   "vaccines": 67272,
-   "fast food": 33315,
-   "germs & disease": 29602,
-   "ice cream": 25438,
-   "candy": 17210,
-   "soda": 15909,
-   "pills & painkillers": 15071,
-   "raw meat": 12330,
-   "plated food": 12266,
-   "sweeteners": 11603,
-   "donuts & cake": 9815,
-   "seed oil": 8628,
-   "processed meat": 8626,
-   "chips & snacks": 8590,
-   "produce": 8267,
-   "chemicals": 8098,
-   "infant formula": 6904,
-   "phones & screens": 6348,
-   "milk": 6193,
-   "food dye": 6190,
-   "sunscreen & cosmetics": 6173,
-   "cereal": 5532,
-   "water & fluoride": 5505,
-   "sugar": 5225,
-   "energy drinks": 5105,
-   "eggs": 4721,
-   "pet food": 4378,
-   "school lunch": 4269,
-   "alcohol": 3999,
-   "tobacco & vapes": 2814
+   "vaccines": 68107,
+   "fast food": 33434,
+   "germs & disease": 29903,
+   "ice cream": 25636,
+   "candy": 17352,
+   "soda": 15992,
+   "pills & painkillers": 15112,
+   "raw meat": 12447,
+   "plated food": 12303,
+   "sweeteners": 11671,
+   "donuts & cake": 9839,
+   "seed oil": 8685,
+   "processed meat": 8671,
+   "chips & snacks": 8632,
+   "chemicals": 8407,
+   "produce": 8338,
+   "infant formula": 6955,
+   "phones & screens": 6381,
+   "milk": 6231,
+   "food dye": 6227,
+   "sunscreen & cosmetics": 6218,
+   "cereal": 5578,
+   "water & fluoride": 5568,
+   "sugar": 5260,
+   "energy drinks": 5135,
+   "eggs": 4743,
+   "pet food": 4391,
+   "school lunch": 4279,
+   "alcohol": 4012,
+   "tobacco & vapes": 2829
   },
   "rfk_only": {
-   "vaccines": 40839,
-   "sweeteners": 15060,
-   "phones & screens": 5359,
-   "candy": 2295,
-   "germs & disease": 1656,
-   "processed meat": 806,
-   "chemicals": 795,
-   "tobacco & vapes": 519,
-   "water & fluoride": 422,
-   "eggs": 387,
+   "vaccines": 41920,
+   "sweeteners": 15358,
+   "phones & screens": 5473,
+   "candy": 2300,
+   "germs & disease": 1665,
+   "chemicals": 856,
+   "plated food": 842,
+   "processed meat": 819,
+   "tobacco & vapes": 556,
+   "water & fluoride": 444,
+   "eggs": 398,
+   "pills & painkillers": 280,
    "food dye": 279,
-   "pills & painkillers": 278,
-   "plated food": 263,
    "raw meat": 245,
-   "donuts & cake": 225,
-   "sugar": 211,
-   "sunscreen & cosmetics": 179,
-   "infant formula": 156,
+   "donuts & cake": 227,
+   "sugar": 212,
+   "sunscreen & cosmetics": 182,
+   "infant formula": 157,
    "energy drinks": 132,
    "milk": 115,
    "seed oil": 99,
    "chips & snacks": 97,
    "fast food": 92,
+   "alcohol": 57,
    "school lunch": 56,
-   "alcohol": 54,
-   "ice cream": 53,
-   "pet food": 34,
+   "ice cream": 55,
+   "pet food": 35,
    "cereal": 19,
    "produce": 18,
    "soda": 14,
@@ -21501,31 +21528,31 @@
  },
  "thing_entropy": {
   "rfk_left": {
-   "bits": 3.618,
-   "effective_kinds": 12.28,
+   "bits": 3.584,
+   "effective_kinds": 11.99,
    "kinds": 30
   },
   "rfk_right": {
-   "bits": 2.826,
+   "bits": 2.825,
    "effective_kinds": 7.09,
    "kinds": 29
   },
   "thing_only": {
-   "bits": 4.398,
-   "effective_kinds": 21.09,
+   "bits": 4.397,
+   "effective_kinds": 21.06,
    "kinds": 30
   },
   "rfk_only": {
-   "bits": 2.108,
-   "effective_kinds": 4.31,
+   "bits": 2.143,
+   "effective_kinds": 4.42,
    "kinds": 31
   }
  },
- "jsd_left_right_things": 0.1272,
+ "jsd_left_right_things": 0.1237,
  "chi2_side_by_thing": {
-  "chi2": 781.331,
+  "chi2": 764.648,
   "dof": 29,
-  "p": 9.49e-146
+  "p": 2.98e-142
  },
  "monthly_left_entropy": {
   "2023-10": {
@@ -21584,9 +21611,9 @@
    "kinds": 6
   },
   "2025-05": {
-   "bits": 1.322,
-   "effective_kinds": 2.5,
-   "kinds": 5
+   "bits": 1.05,
+   "effective_kinds": 2.07,
+   "kinds": 7
   },
   "2025-06": {
    "bits": 1.417,
@@ -21614,8 +21641,8 @@
    "kinds": 10
   },
   "2025-11": {
-   "bits": 1.35,
-   "effective_kinds": 2.55,
+   "bits": 1.33,
+   "effective_kinds": 2.51,
    "kinds": 7
   },
   "2025-12": {
@@ -21686,36 +21713,36 @@
  },
  "doom_tests": {
   "rfk_left_vs_rfk_only": {
-   "U": 69338454.5,
-   "p": 0.0123,
-   "prob_superiority": 0.5166
+   "U": 72888079.5,
+   "p": 0.0105,
+   "prob_superiority": 0.5168
   },
   "rfk_right_vs_rfk_only": {
-   "U": 100648955.0,
-   "p": 0.0628,
-   "prob_superiority": 0.49
+   "U": 103884829.5,
+   "p": 0.0513,
+   "prob_superiority": 0.4895
   },
   "thing_only_vs_rfk_only": {
-   "U": 11408221586.0,
+   "U": 11840894020.5,
    "p": 0.0,
-   "prob_superiority": 0.4412
+   "prob_superiority": 0.4403
   }
  },
  "doom_words_split": {
   "autism": 936,
-  "caps": 651,
-  "cdc": 492,
+  "caps": 653,
+  "cdc": 499,
   "measles": 447,
-  "hhs": 288,
+  "hhs": 295,
   "dangerous": 268,
   "fda": 249,
-  "cause": 204,
+  "cause": 205,
+  "report": 168,
   "could": 134,
-  "report": 132,
-  "may": 125,
-  "chaos": 121,
-  "experts": 119,
-  "ban": 104,
+  "may": 126,
+  "chaos": 122,
+  "experts": 121,
+  "ban": 105,
   "recall": 101,
   "study": 94,
   "deaths": 90,
@@ -21723,61 +21750,61 @@
   "death": 80,
   "die": 80,
   "war on": 74,
-  "announced": 72,
+  "announced": 73,
   "recalled": 72,
   "outbreak": 72,
   "cancer": 71
  },
  "engagement": {
   "rfk_left": {
-   "n": 1856,
+   "n": 1891,
    "median": 1.0,
    "median_ci": [
     1.0,
     1.0
    ],
-   "mean": 26.64,
-   "p99": 432.8500000000015
+   "mean": 26.28,
+   "p99": 421.299999999997
   },
   "rfk_right": {
-   "n": 2860,
+   "n": 2864,
    "median": 1.0,
    "median_ci": [
     1.0,
     1.0
    ],
-   "mean": 18.83,
-   "p99": 299.8199999999997
+   "mean": 18.88,
+   "p99": 299.7399999999998
   },
   "thing_only": {
-   "n": 334232,
+   "n": 337172,
    "median": 0.0,
    "median_ci": [
     0.0,
     0.0
    ],
-   "mean": 10.04,
-   "p99": 145.0
+   "mean": 10.07,
+   "p99": 146.0
   },
   "rfk_only": {
-   "n": 67322,
+   "n": 69567,
    "median": 1.0,
    "median_ci": [
     1.0,
     1.0
    ],
-   "mean": 26.94,
-   "p99": 432.0
+   "mean": 27.04,
+   "p99": 435.0
   }
  },
  "engagement_kruskal": {
-  "H": 2184.772,
+  "H": 2262.418,
   "p": 0.0
  },
  "doom_vs_engagement_spearman": {
-  "rho": 0.0754,
-  "p": 2.21e-07,
-  "n": 4716
+  "rho": 0.0737,
+  "p": 3.57e-07,
+  "n": 4755
  },
  "daily": {
   "rfk_left": [
@@ -22390,10 +22417,10 @@
    1,
    0,
    0,
-   1,
-   0,
-   0,
+   2,
    5,
+   19,
+   14,
    5,
    6,
    2,
@@ -22568,7 +22595,7 @@
    0,
    0,
    9,
-   6,
+   7,
    11,
    1,
    3,
@@ -23586,7 +23613,7 @@
    0,
    3,
    1,
-   6,
+   10,
    8,
    5,
    6,
@@ -24564,7 +24591,7 @@
    40,
    48,
    22,
-   26,
+   27,
    37,
    45,
    28,
@@ -24586,7 +24613,7 @@
    42,
    23,
    33,
-   56,
+   57,
    37,
    54,
    50,
@@ -24604,19 +24631,19 @@
    64,
    61,
    65,
-   64,
+   65,
    40,
    33,
    46,
-   62,
+   63,
    65,
    51,
-   57,
+   58,
    33,
    50,
    48,
-   50,
-   48,
+   51,
+   49,
    72,
    70,
    55,
@@ -24627,7 +24654,7 @@
    50,
    55,
    36,
-   37,
+   38,
    52,
    38,
    457,
@@ -24639,7 +24666,7 @@
    59,
    65,
    50,
-   40,
+   41,
    50,
    54,
    51,
@@ -24652,134 +24679,134 @@
    54,
    60,
    48,
-   64,
+   66,
    76,
    69,
    48,
-   75,
-   72,
-   93,
+   76,
+   74,
+   95,
    71,
-   75,
+   78,
    52,
    45,
-   53,
-   74,
+   54,
+   75,
    59,
    45,
    51,
    50,
    48,
-   54,
+   55,
    64,
    73,
-   61,
-   79,
+   62,
+   80,
    36,
    43,
    47,
-   55,
-   73,
+   56,
+   74,
    52,
-   67,
+   68,
    48,
    59,
    60,
    77,
-   71,
-   82,
-   65,
+   72,
+   83,
+   66,
    60,
    49,
-   58,
+   59,
    79,
    71,
    78,
-   90,
+   91,
    64,
    38,
-   78,
-   80,
-   75,
+   79,
+   81,
+   76,
    77,
-   100,
-   54,
+   101,
+   55,
    42,
    79,
    63,
-   61,
+   62,
    69,
    69,
    47,
    54,
    75,
-   67,
+   68,
    74,
-   95,
+   96,
    72,
    62,
-   51,
-   48,
+   52,
+   49,
    94,
+   88,
    87,
-   85,
-   74,
-   57,
+   76,
+   58,
    66,
    77,
-   77,
-   86,
-   70,
+   78,
+   87,
+   72,
    90,
    92,
    65,
    57,
    84,
    69,
-   72,
-   66,
-   35,
+   73,
+   67,
+   37,
    50,
    60,
-   64,
-   69,
-   76,
-   81,
+   65,
+   71,
+   78,
+   82,
    91,
    46,
-   85,
-   72,
-   85,
-   89,
-   79,
+   87,
+   75,
+   88,
+   91,
+   80,
    78,
    56,
-   76,
+   78,
    75,
-   85,
-   77,
    86,
-   55,
+   78,
+   86,
+   57,
    91,
-   111,
-   105,
+   112,
+   106,
    103,
-   107,
-   68,
+   111,
+   71,
    71,
    55,
-   76,
+   82,
+   109,
+   110,
    103,
-   102,
-   100,
-   115,
-   87,
-   73,
-   74,
-   112,
-   135,
-   117,
-   586,
+   121,
+   88,
+   79,
+   77,
+   307,
+   918,
+   1201,
+   1197,
    807,
    835,
    737,
@@ -24931,9 +24958,9 @@
    514,
    791,
    1311,
-   900,
-   815,
-   891,
+   907,
+   816,
+   909,
    614,
    523,
    901,
@@ -24948,20 +24975,20 @@
    549,
    469,
    664,
-   578,
-   497,
+   579,
+   499,
    500,
    760,
    940,
    885,
-   752,
+   755,
    549,
    525,
-   601,
-   675,
-   684,
+   602,
+   676,
+   685,
    555,
-   494,
+   496,
    646,
    477,
    528,
@@ -25010,11 +25037,11 @@
    680,
    666,
    762,
-   686,
-   705,
+   689,
+   709,
    414,
-   523,
-   556,
+   524,
+   558,
    547,
    536,
    572,
@@ -25039,50 +25066,50 @@
    956,
    732,
    685,
-   480,
+   481,
    618,
    724,
-   769,
-   784,
-   852,
+   770,
+   785,
+   854,
    936,
    644,
    438,
    633,
    739,
    726,
-   829,
+   830,
    625,
-   445,
+   446,
    489,
    554,
    688,
    608,
    519,
-   681,
+   682,
    477,
    396,
-   460,
+   461,
    512,
    594,
    518,
    550,
-   418,
-   359,
+   419,
+   360,
    617,
-   695,
+   697,
    693,
-   770,
+   771,
    655,
-   534,
+   535,
    489,
    583,
    601,
    592,
    577,
-   562,
+   563,
    541,
-   520,
+   521,
    593,
    628,
    641,
@@ -25091,10 +25118,10 @@
    485,
    493,
    496,
-   557,
+   558,
    554,
-   454,
-   481,
+   455,
+   482,
    377,
    357,
    792,
@@ -25104,38 +25131,38 @@
    635,
    411,
    375,
-   525,
-   686,
+   526,
+   687,
    705,
-   619,
+   622,
    572,
    490,
    343,
-   584,
+   585,
    702,
    665,
    357,
    495,
-   381,
-   400,
+   383,
+   401,
    691,
    800,
    900,
-   705,
+   706,
    645,
    494,
    368,
-   619,
-   639,
+   621,
+   640,
    586,
    563,
    576,
-   511,
-   521,
+   512,
+   523,
    552,
-   664,
+   666,
    610,
-   573,
+   574,
    622,
    501,
    420,
@@ -25146,41 +25173,41 @@
    664,
    424,
    382,
-   571,
+   572,
    604,
-   535,
+   537,
    725,
    739,
    477,
    424,
-   599,
+   600,
    762,
    690,
-   694,
+   695,
    666,
    458,
    662,
    728,
    755,
    656,
-   874,
-   528,
-   595,
-   559,
-   665,
    875,
+   529,
+   596,
+   561,
+   665,
+   876,
    806,
    701,
-   657,
+   658,
    446,
-   418,
+   419,
    539,
-   544,
+   545,
    684,
-   715,
+   717,
    639,
    454,
-   381,
+   382,
    610,
    606,
    643,
@@ -25191,48 +25218,48 @@
    679,
    664,
    717,
-   757,
+   758,
    821,
-   631,
-   730,
    632,
+   731,
+   633,
    778,
    815,
    954,
    1349,
    692,
-   495,
-   676,
+   496,
+   678,
    815,
-   690,
-   675,
+   692,
+   676,
    528,
    477,
-   459,
+   460,
    574,
-   786,
+   788,
    590,
    1106,
    876,
    566,
    517,
-   1060,
+   1062,
    1086,
    1122,
    862,
    1030,
    827,
    642,
-   821,
+   822,
    1063,
-   1072,
+   1073,
    1175,
    946,
    657,
-   541,
+   542,
    722,
    1549,
-   1053,
+   1055,
    959,
    895,
    597,
@@ -25318,7 +25345,7 @@
    34,
    21,
    24,
-   13,
+   14,
    31,
    55,
    17,
@@ -25327,24 +25354,24 @@
    60,
    15,
    15,
-   19,
+   20,
    15,
-   15,
+   16,
    16,
    26,
    25,
-   23,
    24,
    24,
+   25,
    33,
-   31,
-   24,
+   32,
+   25,
    21,
    28,
-   42,
-   44,
-   34,
-   17,
+   43,
+   46,
+   35,
+   19,
    27,
    26,
    22,
@@ -25352,9 +25379,9 @@
    25,
    24,
    20,
-   26,
-   39,
-   46,
+   28,
+   40,
+   47,
    42,
    48,
    2
@@ -25787,11 +25814,11 @@
    4,
    3,
    6,
-   12,
-   9,
    13,
-   11,
-   5,
+   9,
+   16,
+   12,
+   6,
    4,
    3,
    3,
@@ -25801,10 +25828,10 @@
    5,
    2,
    2,
+   6,
    4,
-   3,
    11,
-   23,
+   24,
    12,
    4,
    16,
@@ -25845,19 +25872,19 @@
    2,
    4,
    2,
-   7,
+   8,
    8,
    6,
    1,
-   7,
-   22,
+   8,
+   23,
    128,
-   63,
+   68,
    24,
    17,
    12,
    9,
-   59,
+   62,
    12,
    5,
    4,
@@ -25893,7 +25920,7 @@
    21,
    18,
    12,
-   18,
+   19,
    7,
    4,
    7,
@@ -25901,13 +25928,13 @@
    10,
    2,
    4,
-   6,
+   7,
    3,
    10,
    4,
    0,
    2,
-   5,
+   6,
    22,
    16,
    18,
@@ -25918,7 +25945,7 @@
    11,
    10,
    5,
-   12,
+   14,
    11,
    27,
    14,
@@ -25930,11 +25957,11 @@
    6,
    20,
    28,
-   15,
+   16,
    8,
    5,
    19,
-   31,
+   32,
    29,
    14,
    17,
@@ -25944,12 +25971,12 @@
    8,
    21,
    15,
-   17,
+   18,
    7,
    6,
    9,
-   3,
-   9,
+   10,
+   10,
    5,
    10,
    2,
@@ -25957,22 +25984,22 @@
    13,
    20,
    62,
-   26,
+   27,
    9,
    5,
    6,
    10,
    19,
-   14,
+   15,
    17,
    21,
    6,
    1,
    4,
-   27,
-   28,
-   51,
-   306,
+   132,
+   208,
+   1265,
+   1005,
    397,
    220,
    182,
@@ -26063,8 +26090,8 @@
    258,
    218,
    776,
-   591,
-   216,
+   592,
+   217,
    236,
    179,
    118,
@@ -26147,7 +26174,7 @@
    39,
    43,
    307,
-   321,
+   322,
    248,
    131,
    145,
@@ -26280,20 +26307,20 @@
    16,
    36,
    23,
-   14,
+   15,
    5,
    41,
    35,
    39,
    34,
-   69,
+   70,
    65,
    34,
    33,
    29,
    40,
    74,
-   200,
+   201,
    221,
    132,
    70,
@@ -26402,7 +26429,7 @@
    59,
    24,
    265,
-   376,
+   377,
    167,
    87,
    81,
@@ -26416,7 +26443,7 @@
    206,
    95,
    93,
-   142,
+   143,
    110,
    91,
    70,
@@ -26562,13 +26589,18 @@
    },
    {
     "start": "2024-11-15",
-    "end": "2025-05-29",
-    "rate_per_day": 0.434
+    "end": "2025-05-27",
+    "rate_per_day": 0.443
    },
    {
-    "start": "2025-05-30",
+    "start": "2025-05-28",
+    "end": "2025-06-01",
+    "rate_per_day": 9.8
+   },
+   {
+    "start": "2025-06-02",
     "end": "2025-06-10",
-    "rate_per_day": 2.667
+    "rate_per_day": 1.778
    },
    {
     "start": "2025-06-11",
@@ -26673,7 +26705,7 @@
    {
     "start": "2025-11-20",
     "end": "2025-11-22",
-    "rate_per_day": 8.667
+    "rate_per_day": 9.0
    },
    {
     "start": "2025-11-23",
@@ -26819,13 +26851,18 @@
    },
    {
     "start": "2025-05-03",
-    "end": "2025-05-27",
-    "rate_per_day": 0.48
+    "end": "2025-05-29",
+    "rate_per_day": 0.593
    },
    {
-    "start": "2025-05-28",
+    "start": "2025-05-30",
+    "end": "2025-06-02",
+    "rate_per_day": 7.25
+   },
+   {
+    "start": "2025-06-03",
     "end": "2025-06-09",
-    "rate_per_day": 3.0
+    "rate_per_day": 1.429
    },
    {
     "start": "2025-06-10",
@@ -27217,12 +27254,12 @@
    {
     "start": "2024-10-26",
     "end": "2024-11-10",
-    "rate_per_day": 29.188
+    "rate_per_day": 29.25
    },
    {
     "start": "2024-11-11",
     "end": "2024-12-31",
-    "rate_per_day": 49.216
+    "rate_per_day": 49.353
    },
    {
     "start": "2025-01-01",
@@ -27232,57 +27269,67 @@
    {
     "start": "2025-01-02",
     "end": "2025-01-13",
-    "rate_per_day": 51.75
+    "rate_per_day": 51.833
    },
    {
     "start": "2025-01-14",
     "end": "2025-01-31",
-    "rate_per_day": 67.167
+    "rate_per_day": 67.722
    },
    {
     "start": "2025-02-01",
     "end": "2025-02-24",
-    "rate_per_day": 56.167
+    "rate_per_day": 56.5
    },
    {
     "start": "2025-02-25",
     "end": "2025-04-18",
-    "rate_per_day": 70.604
+    "rate_per_day": 71.113
    },
    {
     "start": "2025-04-19",
     "end": "2025-04-20",
-    "rate_per_day": 42.5
+    "rate_per_day": 43.5
    },
    {
     "start": "2025-04-21",
     "end": "2025-05-10",
-    "rate_per_day": 74.25
+    "rate_per_day": 75.4
    },
    {
     "start": "2025-05-11",
     "end": "2025-05-15",
-    "rate_per_day": 103.4
+    "rate_per_day": 104.6
    },
    {
     "start": "2025-05-16",
     "end": "2025-05-19",
-    "rate_per_day": 67.5
+    "rate_per_day": 69.75
    },
    {
     "start": "2025-05-20",
+    "end": "2025-05-23",
+    "rate_per_day": 110.75
+   },
+   {
+    "start": "2025-05-24",
     "end": "2025-05-26",
-    "rate_per_day": 93.429
+    "rate_per_day": 81.333
    },
    {
     "start": "2025-05-27",
-    "end": "2025-05-29",
-    "rate_per_day": 121.333
+    "end": "2025-05-27",
+    "rate_per_day": 307.0
    },
    {
-    "start": "2025-05-30",
+    "start": "2025-05-28",
+    "end": "2025-05-28",
+    "rate_per_day": 918.0
+   },
+   {
+    "start": "2025-05-29",
     "end": "2025-05-30",
-    "rate_per_day": 586.0
+    "rate_per_day": 1199.0
    },
    {
     "start": "2025-05-31",
@@ -27687,7 +27734,7 @@
    {
     "start": "2025-10-29",
     "end": "2025-10-31",
-    "rate_per_day": 868.667
+    "rate_per_day": 877.333
    },
    {
     "start": "2025-11-01",
@@ -27732,12 +27779,12 @@
    {
     "start": "2025-11-14",
     "end": "2025-11-15",
-    "rate_per_day": 621.0
+    "rate_per_day": 621.5
    },
    {
     "start": "2025-11-16",
     "end": "2025-11-17",
-    "rate_per_day": 498.5
+    "rate_per_day": 499.5
    },
    {
     "start": "2025-11-18",
@@ -27752,22 +27799,22 @@
    {
     "start": "2025-11-21",
     "end": "2025-11-21",
-    "rate_per_day": 752.0
+    "rate_per_day": 755.0
    },
    {
     "start": "2025-11-22",
     "end": "2025-11-24",
-    "rate_per_day": 558.333
+    "rate_per_day": 558.667
    },
    {
     "start": "2025-11-25",
     "end": "2025-11-26",
-    "rate_per_day": 679.5
+    "rate_per_day": 680.5
    },
    {
     "start": "2025-11-27",
     "end": "2025-12-01",
-    "rate_per_day": 540.0
+    "rate_per_day": 540.4
    },
    {
     "start": "2025-12-02",
@@ -27877,7 +27924,7 @@
    {
     "start": "2026-01-13",
     "end": "2026-01-17",
-    "rate_per_day": 699.8
+    "rate_per_day": 701.2
    },
    {
     "start": "2026-01-18",
@@ -27886,8 +27933,13 @@
    },
    {
     "start": "2026-01-19",
+    "end": "2026-01-23",
+    "rate_per_day": 547.4
+   },
+   {
+    "start": "2026-01-24",
     "end": "2026-01-24",
-    "rate_per_day": 531.333
+    "rate_per_day": 454.0
    },
    {
     "start": "2026-01-25",
@@ -27957,7 +28009,7 @@
    {
     "start": "2026-02-14",
     "end": "2026-02-14",
-    "rate_per_day": 480.0
+    "rate_per_day": 481.0
    },
    {
     "start": "2026-02-15",
@@ -27967,12 +28019,12 @@
    {
     "start": "2026-02-16",
     "end": "2026-02-18",
-    "rate_per_day": 759.0
+    "rate_per_day": 759.667
    },
    {
     "start": "2026-02-19",
     "end": "2026-02-20",
-    "rate_per_day": 894.0
+    "rate_per_day": 895.0
    },
    {
     "start": "2026-02-21",
@@ -27992,7 +28044,7 @@
    {
     "start": "2026-02-24",
     "end": "2026-02-26",
-    "rate_per_day": 764.667
+    "rate_per_day": 765.0
    },
    {
     "start": "2026-02-27",
@@ -28002,17 +28054,17 @@
    {
     "start": "2026-02-28",
     "end": "2026-03-01",
-    "rate_per_day": 467.0
+    "rate_per_day": 467.5
    },
    {
     "start": "2026-03-02",
     "end": "2026-03-06",
-    "rate_per_day": 610.0
+    "rate_per_day": 610.2
    },
    {
     "start": "2026-03-07",
     "end": "2026-03-09",
-    "rate_per_day": 444.333
+    "rate_per_day": 444.667
    },
    {
     "start": "2026-03-10",
@@ -28022,17 +28074,17 @@
    {
     "start": "2026-03-14",
     "end": "2026-03-15",
-    "rate_per_day": 388.5
+    "rate_per_day": 389.5
    },
    {
     "start": "2026-03-16",
     "end": "2026-03-20",
-    "rate_per_day": 686.0
+    "rate_per_day": 686.6
    },
    {
     "start": "2026-03-21",
     "end": "2026-03-29",
-    "rate_per_day": 555.444
+    "rate_per_day": 555.778
    },
    {
     "start": "2026-03-30",
@@ -28047,7 +28099,7 @@
    {
     "start": "2026-04-04",
     "end": "2026-04-10",
-    "rate_per_day": 502.857
+    "rate_per_day": 503.286
    },
    {
     "start": "2026-04-11",
@@ -28072,12 +28124,12 @@
    {
     "start": "2026-04-20",
     "end": "2026-04-20",
-    "rate_per_day": 525.0
+    "rate_per_day": 526.0
    },
    {
     "start": "2026-04-21",
     "end": "2026-04-23",
-    "rate_per_day": 670.0
+    "rate_per_day": 671.333
    },
    {
     "start": "2026-04-24",
@@ -28092,12 +28144,12 @@
    {
     "start": "2026-04-27",
     "end": "2026-04-29",
-    "rate_per_day": 650.333
+    "rate_per_day": 650.667
    },
    {
     "start": "2026-04-30",
     "end": "2026-05-03",
-    "rate_per_day": 408.25
+    "rate_per_day": 409.0
    },
    {
     "start": "2026-05-04",
@@ -28112,7 +28164,7 @@
    {
     "start": "2026-05-07",
     "end": "2026-05-08",
-    "rate_per_day": 675.0
+    "rate_per_day": 675.5
    },
    {
     "start": "2026-05-09",
@@ -28127,7 +28179,7 @@
    {
     "start": "2026-05-11",
     "end": "2026-05-22",
-    "rate_per_day": 586.333
+    "rate_per_day": 587.083
    },
    {
     "start": "2026-05-23",
@@ -28147,7 +28199,7 @@
    {
     "start": "2026-06-01",
     "end": "2026-06-03",
-    "rate_per_day": 570.0
+    "rate_per_day": 571.0
    },
    {
     "start": "2026-06-04",
@@ -28162,7 +28214,7 @@
    {
     "start": "2026-06-08",
     "end": "2026-06-12",
-    "rate_per_day": 682.2
+    "rate_per_day": 682.6
    },
    {
     "start": "2026-06-13",
@@ -28177,42 +28229,42 @@
    {
     "start": "2026-06-18",
     "end": "2026-06-18",
-    "rate_per_day": 874.0
+    "rate_per_day": 875.0
    },
    {
     "start": "2026-06-19",
     "end": "2026-06-22",
-    "rate_per_day": 586.75
+    "rate_per_day": 587.75
    },
    {
     "start": "2026-06-23",
     "end": "2026-06-24",
-    "rate_per_day": 840.5
+    "rate_per_day": 841.0
    },
    {
     "start": "2026-06-25",
     "end": "2026-06-26",
-    "rate_per_day": 679.0
+    "rate_per_day": 679.5
    },
    {
     "start": "2026-06-27",
     "end": "2026-06-28",
-    "rate_per_day": 432.0
+    "rate_per_day": 432.5
    },
    {
     "start": "2026-06-29",
     "end": "2026-06-30",
-    "rate_per_day": 541.5
+    "rate_per_day": 542.0
    },
    {
     "start": "2026-07-01",
     "end": "2026-07-03",
-    "rate_per_day": 679.333
+    "rate_per_day": 680.0
    },
    {
     "start": "2026-07-04",
     "end": "2026-07-05",
-    "rate_per_day": 417.5
+    "rate_per_day": 418.0
    },
    {
     "start": "2026-07-06",
@@ -28227,7 +28279,7 @@
    {
     "start": "2026-07-13",
     "end": "2026-07-20",
-    "rate_per_day": 703.875
+    "rate_per_day": 704.375
    },
    {
     "start": "2026-07-21",
@@ -28252,22 +28304,22 @@
    {
     "start": "2026-07-26",
     "end": "2026-07-26",
-    "rate_per_day": 495.0
+    "rate_per_day": 496.0
    },
    {
     "start": "2026-07-27",
     "end": "2026-07-30",
-    "rate_per_day": 714.0
+    "rate_per_day": 715.25
    },
    {
     "start": "2026-07-31",
     "end": "2026-08-03",
-    "rate_per_day": 509.5
+    "rate_per_day": 509.75
    },
    {
     "start": "2026-08-04",
     "end": "2026-08-04",
-    "rate_per_day": 786.0
+    "rate_per_day": 788.0
    },
    {
     "start": "2026-08-05",
@@ -28292,7 +28344,7 @@
    {
     "start": "2026-08-10",
     "end": "2026-08-12",
-    "rate_per_day": 1089.333
+    "rate_per_day": 1090.0
    },
    {
     "start": "2026-08-13",
@@ -28307,12 +28359,12 @@
    {
     "start": "2026-08-17",
     "end": "2026-08-17",
-    "rate_per_day": 821.0
+    "rate_per_day": 822.0
    },
    {
     "start": "2026-08-18",
     "end": "2026-08-20",
-    "rate_per_day": 1103.333
+    "rate_per_day": 1103.667
    },
    {
     "start": "2026-08-21",
@@ -28322,7 +28374,7 @@
    {
     "start": "2026-08-22",
     "end": "2026-08-23",
-    "rate_per_day": 599.0
+    "rate_per_day": 599.5
    },
    {
     "start": "2026-08-24",
@@ -28337,7 +28389,7 @@
    {
     "start": "2026-08-26",
     "end": "2026-08-28",
-    "rate_per_day": 969.0
+    "rate_per_day": 969.667
    },
    {
     "start": "2026-08-29",
@@ -28412,7 +28464,7 @@
    {
     "start": "2026-10-24",
     "end": "2026-11-21",
-    "rate_per_day": 25.931
+    "rate_per_day": 25.966
    },
    {
     "start": "2026-11-22",
@@ -28422,17 +28474,17 @@
    {
     "start": "2026-11-27",
     "end": "2026-12-02",
-    "rate_per_day": 15.833
+    "rate_per_day": 16.167
    },
    {
     "start": "2026-12-03",
     "end": "2026-12-24",
-    "rate_per_day": 26.636
+    "rate_per_day": 27.182
    },
    {
     "start": "2026-12-25",
     "end": "2026-12-28",
-    "rate_per_day": 43.75
+    "rate_per_day": 44.25
    },
    {
     "start": "2026-12-29",
@@ -28443,157 +28495,157 @@
  },
  "hawkes": {
   "rfk_left": {
-   "mu_per_day": 0.3762,
-   "branching_ratio": 0.7647,
-   "decay_hours": 3.76,
-   "n": 1897
+   "mu_per_day": 0.3693,
+   "branching_ratio": 0.7732,
+   "decay_hours": 3.92,
+   "n": 1932
   },
   "rfk_right": {
-   "mu_per_day": 0.4931,
-   "branching_ratio": 0.7987,
-   "decay_hours": 1.82,
-   "n": 2903
+   "mu_per_day": 0.4936,
+   "branching_ratio": 0.7988,
+   "decay_hours": 1.81,
+   "n": 2907
   },
   "thing_only": {
-   "mu_per_day": 9.6877,
-   "branching_ratio": 0.9685,
+   "mu_per_day": 9.7028,
+   "branching_ratio": 0.9687,
    "decay_hours": 0.81,
-   "n": 365396
+   "n": 368336
   }
  },
  "hour_of_day_rfk_left": {
-  "R": 0.3547,
-  "z": 238.608,
-  "p": 8.38e-108,
-  "peak_hour_utc": 18.45,
-  "n": 1897
+  "R": 0.3553,
+  "z": 243.95,
+  "p": 3.24e-110,
+  "peak_hour_utc": 18.49,
+  "n": 1932
  },
  "news_social_xcorr": {
   "by_lag_days": [
    [
     -14,
-    -0.2495
+    -0.25
    ],
    [
     -13,
-    -0.249
+    -0.2495
    ],
    [
     -12,
-    -0.2487
+    -0.2492
    ],
    [
     -11,
-    -0.2484
+    -0.2489
    ],
    [
     -10,
-    -0.248
+    -0.2485
    ],
    [
     -9,
-    -0.2475
+    -0.248
    ],
    [
     -8,
-    -0.247
+    -0.2475
    ],
    [
     -7,
-    -0.2465
+    -0.2471
    ],
    [
     -6,
-    -0.2461
+    -0.2467
    ],
    [
     -5,
-    -0.246
+    -0.2466
    ],
    [
     -4,
-    -0.2457
+    -0.2462
    ],
    [
     -3,
-    -0.2451
+    -0.2457
    ],
    [
     -2,
-    -0.2446
+    -0.2452
    ],
    [
     -1,
-    -0.2442
+    -0.2447
    ],
    [
     0,
-    -0.2435
+    -0.244
    ],
    [
     1,
-    -0.2432
+    -0.2438
    ],
    [
     2,
-    -0.2422
+    -0.2428
    ],
    [
     3,
-    -0.2417
+    -0.2422
    ],
    [
     4,
-    -0.2408
+    -0.2413
    ],
    [
     5,
-    -0.2385
+    -0.239
    ],
    [
     6,
-    -0.2377
+    -0.2382
    ],
    [
     7,
-    -0.2367
+    -0.2372
    ],
    [
     8,
-    -0.2361
+    -0.2366
    ],
    [
     9,
-    -0.2355
+    -0.236
    ],
    [
     10,
-    -0.2336
+    -0.2342
    ],
    [
     11,
-    -0.2316
+    -0.2321
    ],
    [
     12,
-    -0.2312
+    -0.2317
    ],
    [
     13,
-    -0.2307
+    -0.2312
    ],
    [
     14,
-    -0.2281
+    -0.2286
    ]
   ],
   "peak": [
    14,
-   -0.2281
+   -0.2286
   ]
  },
  "rfk_face_x": {
-  "left_mean": 0.3221,
+  "left_mean": 0.3231,
   "right_mean": 0.6469
  }
 }
